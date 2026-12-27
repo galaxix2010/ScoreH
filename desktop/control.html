@@ -1,0 +1,1570 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScoreH</title>
+<link rel="icon" href="data:image/png;base64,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">
+<style>
+  :root { --acc:#4f8cff; --acc2:#7c5cff; --fg:#e6e8ec; --mut:#9aa2b1;
+          --card:rgba(255,255,255,.045); --line:rgba(255,255,255,.08); }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { height:100%; }
+  body {
+    font-family:"Segoe UI Variable","Segoe UI",system-ui,sans-serif;
+    background:radial-gradient(1200px 800px at 20% 10%,#1b2030 0%,#0f1115 55%,#0b0d11 100%);
+    color:var(--fg); overflow:hidden; display:flex; justify-content:center;
+    align-items:flex-start; padding:26px 24px 92px;
+  }
+  .glow { position:fixed; border-radius:50%; filter:blur(90px); opacity:.45; pointer-events:none; }
+  .g1 { width:420px; height:420px; left:-100px; top:-100px; background:#2b4a8b; }
+  .g2 { width:400px; height:400px; right:-80px; bottom:-90px; background:#4a2b8b; }
+  /* 底部 92px 留给固定账号入口；内容在自己的滚动区内滚动，任何滚动位置都不会被入口盖住。 */
+  .wrap { position:relative; z-index:2; width:100%; max-width:1000px;
+          height:100%; overflow-y:auto; overflow-x:hidden;
+          scrollbar-width:thin; scrollbar-color:rgba(255,255,255,.18) transparent; }
+
+  /* header */
+  .topline { display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+  .logo { width:38px; height:38px; border-radius:10px;
+          box-shadow:0 4px 14px rgba(79,140,255,.35); flex:none; }
+  h1 { font-size:30px; font-weight:700; letter-spacing:.3px;
+       background:linear-gradient(92deg,var(--acc),var(--acc2));
+       -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; }
+  .ver { font-size:12px; color:var(--mut); border:1px solid var(--line);
+         padding:3px 10px; border-radius:20px; font-variant-numeric:tabular-nums;
+         background:rgba(255,255,255,.03); }
+  .dots { margin-left:auto; display:flex; align-items:center; gap:9px;
+          font-size:13px; color:var(--mut); }
+  .sub { color:var(--mut); font-size:13px; margin-top:3px; }
+
+  /* dashboard gauges */
+  .dashboard { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin:22px 0 16px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:16px;
+          padding:15px 17px 14px; transition:border-color .2s,transform .2s; }
+  .stat:hover { border-color:rgba(79,140,255,.35); transform:translateY(-1px); }
+  .stat .lab { font-size:12px; color:var(--mut); letter-spacing:.4px; }
+  .stat .val { font-size:27px; font-weight:650; margin-top:7px; line-height:1;
+               font-variant-numeric:tabular-nums;
+               background:linear-gradient(92deg,#eaf0ff,#cdd9ff);
+               -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; }
+  .stat .unit { font-size:11.5px; color:var(--mut); margin-top:5px;
+                white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .bar { height:6px; border-radius:4px; background:rgba(255,255,255,.075);
+         margin-top:11px; overflow:hidden; }
+  .bar > i { display:block; height:100%; width:0; border-radius:4px;
+             background:linear-gradient(90deg,var(--acc),var(--acc2));
+             transition:width .45s cubic-bezier(.2,.7,.2,1); }
+
+  /* settings + system info */
+  .cols { display:grid; grid-template-columns:1.12fr .88fr; gap:14px; }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:16px;
+           padding:17px 19px 18px; }
+  .panel h2 { font-size:12.5px; color:var(--mut); font-weight:650; letter-spacing:.5px;
+              margin-bottom:13px; text-transform:uppercase; }
+  label { display:block; font-size:12.5px; color:var(--mut); margin:12px 0 5px; }
+  label:first-of-type { margin-top:0; }
+  select,input {
+    width:100%; padding:10px 12px; border-radius:10px;
+    border:1px solid rgba(255,255,255,.1); background:rgba(255,255,255,.045);
+    color:var(--fg); font-size:13.5px; outline:none; transition:border-color .15s;
+  }
+  select:focus,input:focus { border-color:var(--acc); }
+  select option { background:#1a1d28; color:var(--fg); }
+  .checkrow { display:flex; align-items:center; gap:8px; font-size:12.5px;
+              color:var(--mut); margin:12px 0 2px; cursor:pointer; line-height:1.45; }
+  .checkrow input { width:auto; margin:0; accent-color:var(--acc); cursor:pointer; flex:none; }
+  .row { display:flex; gap:10px; }
+  .btns { display:flex; gap:10px; margin-top:16px; }
+  button {
+    flex:1; padding:11px 12px; border-radius:10px; border:none; cursor:pointer;
+    font-size:13.5px; font-weight:600; color:#fff;
+    transition:transform .12s,filter .15s,background .15s;
+  }
+  button:active { transform:translateY(1px); }
+  button:disabled { opacity:.38; cursor:not-allowed; }
+  .primary { background:linear-gradient(135deg,var(--acc),#3a6fd8);
+             box-shadow:0 4px 16px rgba(79,140,255,.28); }
+  .primary:hover:not(:disabled) { filter:brightness(1.12); }
+  .chat { background:linear-gradient(135deg,var(--acc2),#5a3fd8);
+          box-shadow:0 4px 16px rgba(124,92,255,.28); }
+  .chat:hover:not(:disabled) { filter:brightness(1.12); }
+  .ghost { background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.1); color:var(--fg); }
+  .ghost:hover:not(:disabled) { background:rgba(255,255,255,.11); }
+
+  /* system info rows */
+  .kv { display:flex; justify-content:space-between; align-items:baseline;
+        font-size:13px; padding:8px 0; border-bottom:1px solid rgba(255,255,255,.05); gap:12px; }
+  .kv:last-child { border-bottom:none; }
+  .kv .k { color:var(--mut); flex:none; }
+  .kv .v { font-variant-numeric:tabular-nums; text-align:right;
+           overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+
+  .status {
+    margin-top:16px; padding:12px 15px; border-radius:12px;
+    background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.06);
+    font-size:12.5px; color:var(--mut); display:flex; align-items:center; gap:8px;
+    min-height:20px; line-height:1.45;
+  }
+  .dot { width:9px; height:9px; border-radius:50%; background:var(--mut); flex:none; }
+  .dot.ok { background:#4ade80; box-shadow:0 0 10px #4ade8088; }
+  .dot.busy { background:#fbbf24; box-shadow:0 0 10px #fbbf2488; }
+  .dot.err { background:#f87171; box-shadow:0 0 10px #f8717188; }
+  .hint { font-size:11.5px; color:#6b7280; margin-top:14px; line-height:1.5; }
+  .hint a { color:var(--acc); text-decoration:none; }
+  .hint a:hover { text-decoration:underline; }
+
+  /* ---------- 版本信息页（设置 → 版本信息） ---------- */
+  .about { position:fixed; inset:0; z-index:90; display:none; align-items:center;
+           justify-content:center; padding:24px; background:rgba(4,6,11,.68);
+           backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); }
+  .about.open { display:flex; animation:fade .18s ease; }
+  @keyframes fade { from{opacity:0; transform:translateY(4px)} to{opacity:1; transform:none} }
+  .aboutcard { width:min(420px,100%); border-radius:18px; padding:26px 24px 20px; text-align:center;
+               background:linear-gradient(180deg,#1c2130,#12151d); border:1px solid rgba(255,255,255,.09);
+               box-shadow:0 24px 70px rgba(0,0,0,.55); }
+  .aboutcard .alogo { width:64px; height:64px; border-radius:16px; margin:0 auto 12px; display:block;
+                      box-shadow:0 6px 24px rgba(79,140,255,.35); }
+  .aboutcard h3 { font-size:22px; font-weight:700; letter-spacing:.3px; }
+  .aboutcard .aver { display:inline-block; margin:10px 0 14px; }
+  .aboutcard .akv { text-align:left; margin-bottom:12px; }
+  .aboutcard .akv .kv { padding:8px 0; }
+  .aboutcard a { color:var(--acc); text-decoration:none; }
+  .aboutcard a:hover { text-decoration:underline; }
+  .aboutcard .aclose { width:100%; }
+  .aboutcard .alegal { font-size:10.5px; color:var(--mut); line-height:1.55; text-align:left;
+                       margin:0 0 12px; }
+
+  /* ---------- 搭配凌美核心（ScoreH 是免费引擎；完整能力在凌美核心） ---------- */
+  .companion { margin-top:18px; display:flex; align-items:center; gap:18px; flex-wrap:wrap;
+               border-color:rgba(91,140,255,.30);
+               background:linear-gradient(135deg,rgba(47,74,130,.20),rgba(20,25,36,.72)); }
+  .companion .cbody { flex:1 1 360px; min-width:0; }
+  .companion .ctitle { font-size:14px; font-weight:700; color:var(--fg); margin-bottom:5px; }
+  .companion p { margin:0; font-size:12.5px; line-height:1.65; color:var(--mut); }
+  .companion .cta { flex:none; display:inline-flex; align-items:center; gap:6px; padding:10px 15px;
+                    border-radius:11px; background:linear-gradient(135deg,var(--acc),var(--acc2));
+                    color:#fff; font-size:13px; font-weight:700; text-decoration:none;
+                    box-shadow:0 6px 18px rgba(79,140,255,.26); }
+  .companion .cta:hover { filter:brightness(1.08); text-decoration:none; }
+  .companion .cnote { margin-top:7px; font-size:11px; color:#75829b; line-height:1.55; }
+  @media (max-width:640px) { .companion { align-items:flex-start; } .companion .cta { width:100%; justify-content:center; } }
+
+  /* ---------- 左下角 GX 账号入口 ---------- */
+  .accountDock { position:fixed; left:16px; bottom:16px; z-index:70;
+                 max-width:min(330px,calc(100vw - 32px)); }
+  .accountBtn { display:flex; align-items:center; gap:9px; width:100%; max-width:100%;
+                padding:8px 13px 8px 8px; border-radius:999px;
+                background:rgba(22,27,38,.84); border:1px solid rgba(255,255,255,.12);
+                box-shadow:0 10px 30px rgba(0,0,0,.42);
+                backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+                color:var(--fg); font-size:13px; font-weight:600; text-align:left;
+                transition:border-color .18s,background .18s,box-shadow .18s,transform .12s; }
+  .accountBtn:hover { border-color:rgba(79,140,255,.55); background:rgba(30,37,54,.94);
+                      box-shadow:0 12px 34px rgba(0,0,0,.5),0 0 0 3px rgba(79,140,255,.08); }
+  .accountBtn .aname { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .accountBtn .ache { color:var(--mut); font-size:16px; line-height:1; flex:none; margin-left:-2px; }
+  .accountBtn .adot { display:none; width:7px; height:7px; border-radius:50%; flex:none;
+                      background:#4ade80; box-shadow:0 0 8px rgba(74,222,128,.55); }
+  .accountBtn.logged .adot { display:block; }
+  .accountBtn.logged.offline .adot { background:#fbbf24; box-shadow:0 0 8px rgba(251,191,36,.5); }
+  .ava { width:28px; height:28px; border-radius:50%; flex:none; display:flex;
+         align-items:center; justify-content:center; overflow:hidden;
+         background:linear-gradient(135deg,var(--acc),var(--acc2));
+         color:#fff; font-size:11px; font-weight:700; letter-spacing:.2px;
+         box-shadow:0 2px 10px rgba(79,140,255,.3); }
+  .ava img { width:100%; height:100%; object-fit:cover; display:block; }
+
+  /* ---------- GX 账号弹窗（登录 / 注册 / 已登录资料） ---------- */
+  .accountModal { position:fixed; inset:0; z-index:95; display:none; align-items:center;
+                  justify-content:center; padding:24px; background:rgba(4,6,11,.7);
+                  backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); }
+  .accountModal.open { display:flex; animation:fade .18s ease; }
+  .accountCard { position:relative; width:min(500px,100%); max-height:calc(100vh - 48px);
+                 overflow-y:auto; border-radius:18px; padding:24px 24px 18px;
+                 background:linear-gradient(180deg,#1c2130,#12151d);
+                 border:1px solid rgba(255,255,255,.09);
+                 box-shadow:0 24px 70px rgba(0,0,0,.55); }
+  .accountClose { position:absolute; top:12px; right:12px; width:32px; height:32px;
+                  flex:none; padding:0; border-radius:10px; font-size:18px; line-height:1;
+                  color:var(--mut); background:rgba(255,255,255,.06);
+                  border:1px solid rgba(255,255,255,.1); }
+  .accountClose:hover { color:var(--fg); background:rgba(255,255,255,.12); }
+  .accountHead h3 { font-size:20px; font-weight:700; letter-spacing:.3px; padding-right:36px; }
+  .accountSub { margin-top:4px; font-size:11.5px; color:var(--mut); }
+  .accountNotice { display:none; margin-top:12px; padding:9px 12px; border-radius:10px;
+                   font-size:12.5px; line-height:1.5; border:1px solid transparent;
+                   word-break:break-word; }
+  .accountNotice.on { display:block; }
+  .accountNotice.ok { color:#a7f3c7; background:rgba(74,222,128,.09); border-color:rgba(74,222,128,.28); }
+  .accountNotice.warn { color:#fde3a7; background:rgba(251,191,36,.09); border-color:rgba(251,191,36,.28); }
+  .accountNotice.err { color:#fecaca; background:rgba(248,113,113,.1); border-color:rgba(248,113,113,.3); }
+  .accountNotice.info { color:#c7d6ff; background:rgba(79,140,255,.1); border-color:rgba(79,140,255,.28); }
+  .accountTabs { display:flex; gap:4px; margin:16px 0 4px; padding:4px; border-radius:12px;
+                 background:rgba(255,255,255,.045); border:1px solid rgba(255,255,255,.06); }
+  .accountTabs[hidden] { display:none; }
+  .accountTabs button { flex:1; padding:9px 10px; border-radius:9px; background:transparent;
+                        color:var(--mut); font-size:13.5px; font-weight:600; box-shadow:none; }
+  .accountTabs button:hover:not(.on):not(:disabled) { color:var(--fg); background:rgba(255,255,255,.05); }
+  .accountTabs button.on { color:#fff;
+                           background:linear-gradient(135deg,rgba(79,140,255,.34),rgba(124,92,255,.3));
+                           box-shadow:inset 0 0 0 1px rgba(124,150,255,.35); }
+  .accountPane { padding-top:6px; }
+  .accountPane[hidden] { display:none; }
+  .afield { margin-top:12px; }
+  .afield > label { display:block; margin:0 0 5px; font-size:12.5px; color:var(--mut); }
+  .afield input { margin:0; }
+  .afield input::placeholder { color:#5c6678; }
+  .aregintro { margin-top:12px; padding:10px 12px; border-radius:10px; font-size:12px;
+               line-height:1.6; color:#c7d6ff; background:rgba(79,140,255,.08);
+               border:1px solid rgba(79,140,255,.2); }
+  .aagrees { margin-top:14px; display:flex; flex-direction:column; gap:8px; }
+  .aagree { display:flex; align-items:flex-start; gap:8px; font-size:12px; line-height:1.55;
+            color:var(--mut); }
+  .aagree input { width:auto; flex:none; margin:2px 0 0; padding:0; accent-color:var(--acc);
+                  cursor:pointer; }
+  .aagree label { display:inline; margin:0; font-size:12px; line-height:1.55; color:var(--mut);
+                  cursor:pointer; }
+  .aagree a, .accountFoot a, .asupport a { color:var(--acc); text-decoration:none; }
+  .aagree a:hover, .accountFoot a:hover, .asupport a:hover { text-decoration:underline; }
+  .aerr { min-height:18px; margin-top:10px; font-size:12.5px; line-height:1.45;
+          color:#fca5a5; word-break:break-word; }
+  .asubmit { width:100%; flex:none; margin-top:6px; padding:11px 14px; }
+  .alinkrow { margin-top:11px; text-align:center; }
+  .alinkbox { margin-top:12px; padding:10px 12px; border-radius:11px; font-size:12.5px;
+              color:var(--mut); background:rgba(255,255,255,.03);
+              border:1px solid rgba(255,255,255,.07); }
+  .alinkbox summary { cursor:pointer; color:var(--acc); font-weight:600; }
+  .alinkbox .afield { margin-top:9px; }
+  .alinkbox .asubmit { margin-top:8px; }
+  .linkbtn { flex:none; display:inline-block; padding:0; border:none; background:none;
+             color:var(--acc); font-size:12.5px; font-weight:600; box-shadow:none; cursor:pointer; }
+  .linkbtn:hover:not(:disabled) { text-decoration:underline; filter:none; }
+  .aprofile { display:flex; align-items:center; gap:14px; margin-top:14px; }
+  .avaBig { width:54px; height:54px; font-size:20px; border-radius:16px; }
+  .aprofilemeta { min-width:0; }
+  .aprofilename { font-size:18px; font-weight:700; line-height:1.3; overflow-wrap:anywhere; }
+  .aprofilesub { margin-top:3px; font-size:11.5px; color:var(--mut); }
+  .accountCard .akv { margin-top:14px; padding-top:2px; border-top:1px solid rgba(255,255,255,.06); }
+  .accountCard .akv .kv { padding:9px 0; font-size:13px; }
+  .accountCard .akv .v { max-width:65%; }
+  .aoffline { margin-top:12px; padding:9px 12px; border-radius:10px; font-size:12.5px;
+              color:#fde3a7; background:rgba(251,191,36,.09);
+              border:1px solid rgba(251,191,36,.28); line-height:1.5; }
+  .aoffline[hidden] { display:none; }
+  .asupport { margin-top:14px; padding:12px 13px; border-radius:11px; font-size:12.5px;
+              line-height:1.65; color:var(--mut); background:rgba(255,255,255,.035);
+              border:1px solid rgba(255,255,255,.07); }
+  .asupport p { margin-bottom:6px; }
+  .asupport a { font-weight:600; }
+  .abatch { margin-top:12px; font-size:12px; line-height:1.55; color:var(--mut); }
+  .accountActions { display:flex; gap:10px; margin-top:14px; }
+  .accountActions button { flex:1; }
+  .danger { color:#fecaca; border-color:rgba(248,113,113,.28); }
+  .danger:hover:not(:disabled) { background:rgba(248,113,113,.12); }
+  .accountFoot { margin-top:16px; padding-top:12px; border-top:1px solid rgba(255,255,255,.06);
+                 font-size:11px; line-height:1.65; color:#6b7280; }
+  .accountBtn:focus-visible, .accountCard button:focus-visible {
+    outline:2px solid var(--acc); outline-offset:2px; }
+  .toast { position:fixed; left:50%; bottom:82px; transform:translate(-50%,8px); z-index:130;
+           max-width:min(440px,calc(100vw - 32px)); padding:10px 14px; border-radius:11px;
+           background:rgba(22,27,38,.96); border:1px solid rgba(255,255,255,.14);
+           box-shadow:0 12px 40px rgba(0,0,0,.5); color:var(--fg); font-size:12.5px;
+           line-height:1.5; text-align:center; opacity:0; pointer-events:none;
+           transition:opacity .18s,transform .18s; }
+  .toast.show { opacity:1; transform:translate(-50%,0); }
+  @media (max-width:640px) {
+    body { padding:18px 14px 92px; }
+    .accountModal { padding:14px; }
+    .accountCard { padding:22px 18px 16px; max-height:calc(100vh - 28px); }
+  }
+</style>
+</head>
+<body>
+  <div class="glow g1"></div><div class="glow g2"></div>
+  <div class="wrap">
+    <div class="topline">
+      <img class="logo" src="data:image/png;base64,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" alt="ScoreH"><h1>ScoreH</h1>
+      <span class="ver" id="ver">v—</span>
+    </div>
+    <div class="sub">Qwen4-35B-A3B 本地推理</div>
+
+    <!-- 表盘：生成速度 / 显存 / 上下文 / 运行时长 -->
+    <div class="dashboard">
+      <div class="stat">
+        <div class="lab">生成速度</div>
+        <div class="val" id="m_tok">—</div>
+        <div class="unit">tok/s</div>
+        <div class="bar"><i id="b_tok"></i></div>
+      </div>
+      <div class="stat">
+        <div class="lab">显存占用</div>
+        <div class="val" id="m_vram">—</div>
+        <div class="unit" id="m_vram_u">GB</div>
+        <div class="bar"><i id="b_vram"></i></div>
+      </div>
+      <div class="stat">
+        <div class="lab">上下文上限</div>
+        <div class="val" id="m_ctx">—</div>
+        <div class="unit" id="m_ctx_u">可扩展</div>
+        <div class="bar"><i id="b_ctx"></i></div>
+      </div>
+      <div class="stat">
+        <div class="lab">运行时长</div>
+        <div class="val" id="m_up">—</div>
+        <div class="unit" id="m_model">未加载</div>
+        <div class="bar"><i id="b_up"></i></div>
+      </div>
+    </div>
+
+    <div class="cols">
+      <!-- 设置 -->
+      <div class="panel">
+        <h2>设置</h2>
+        <label>后端</label>
+        <select id="backend">
+          <option value="fast" selected>gpu-fast · 独占最快（~20GB，需先停其它推理引擎）· 默认</option>
+          <option value="lowvram">gpu-lowvram · 与其它引擎共存（~5.5GB）</option>
+          <option value="coexist">gpu-coexist（~10GB）</option>
+          <option value="cpu">cpu · 慢但安全</option>
+        </select>
+        <label class="checkrow"><input type="checkbox" id="mmvq" checked>
+          量化主干 --mmvq（原始量化块直读，更快）</label>
+        <label class="checkrow"><input type="checkbox" id="mmvq_shared">
+          极速档 --mmvq-shared（shared expert Q8_1 GEMV：短聊天/非工具任务更快；agent 工具调用质量可能下降，默认关）</label>
+        <label class="checkrow"><input type="checkbox" id="dsh_compat" checked>
+          DSH 兼容模式（未指定思考档的请求默认 thinking=low：46 题 39→45；Web UI 不受影响）</label>
+        <label>KV 精度</label>
+        <select id="kv_fmt">
+          <option value="f32">f32 · 原始精度</option>
+          <option value="f16" selected>f16 · 半精度 KV（默认；20KB/token，24GB 卡约到 100K+）</option>
+          <option value="q8_0">q8_0 · 8-bit KV（10KB/token，KV 容量翻倍）</option>
+        </select>
+        <label class="checkrow"><input type="checkbox" id="kv_offload" checked>
+          KV 主机分级 --kv-offload（GPU 只留最近常驻窗，冷 KV 放主机内存并镜像；长上下文 100K+，20K 实测不降速）</label>
+        <div class="row">
+          <div style="flex:1"><label>端口</label>
+            <input id="port" type="number" value="8765"></div>
+          <div style="flex:1"><label>上下文长度</label>
+  <input id="ctx" type="number" value="1048576" min="0" max="1048576"></div>
+          <div style="flex:1"><label>预填充分块</label>
+            <input id="prefill_chunk" type="number" value="1024" min="0"></div>
+        </div>
+        <div class="row">
+          <div style="flex:1"><label>GPU KV 常驻窗（token）</label>
+            <input id="kv_resident" type="number" value="32768" min="2048" step="4"></div>
+        </div>
+        <div class="btns">
+          <button class="ghost" id="resetDefaults" onclick="doResetDefaults()">恢复最佳设置</button>
+          <button class="ghost" id="saveProfile" onclick="doSaveProfile()">保存配置</button>
+          <button class="ghost" id="loadProfile" onclick="doLoadProfile()" disabled>读取配置</button>
+        </div>
+        <div class="btns" id="applyRow" style="display:none">
+          <button class="primary" id="applySettings" onclick="applySettings()">应用设置（重启服务）</button>
+        </div>
+        <div class="hint" id="cfgHint">「恢复最佳设置」= fast + mmvq + f16 KV + offload + 1M 窗口 + 预填充 1024 + 常驻 32768（默认质量优先档）。需要更快可选「极速档 --mmvq-shared」（聊天/短任务；agent 工具调用质量可能下降，默认关）。修改设置后：未启动时点「启动服务」生效；运行中点「应用设置（重启服务）」，重启服务后生效。</div>
+        <div class="btns">
+          <button class="primary" id="start" onclick="doStart()">启动服务</button>
+          <button class="ghost" id="stop" onclick="doStop()" disabled>卸载模型</button>
+        </div>
+        <div class="btns">
+          <button class="chat" id="chat" onclick="doChat()">打开聊天界面 →</button>
+        </div>
+        <div class="btns">
+          <button class="ghost" id="aboutBtn" onclick="openAbout()">版本信息</button>
+        </div>
+      </div>
+
+      <!-- 系统信息 -->
+      <div class="panel">
+        <h2>系统信息</h2>
+        <div class="kv"><span class="k">GPU</span><span class="v" id="s_gpu">—</span></div>
+        <div class="kv"><span class="k">显存</span><span class="v" id="s_vram">—</span></div>
+        <div class="kv"><span class="k">模型</span><span class="v" id="s_model">—</span></div>
+        <div class="kv"><span class="k">后端</span><span class="v" id="s_backend">—</span></div>
+        <div class="kv"><span class="k">端口</span><span class="v" id="s_port">—</span></div>
+        <div class="kv"><span class="k">版本</span><span class="v" id="s_ver">—</span></div>
+      </div>
+    </div>
+
+    <!-- ScoreH 是免费本地引擎；完整记忆/Agent 工作台/账号与团队在凌美核心。 -->
+    <div class="panel companion" id="companionCard">
+      <div class="cbody">
+        <div class="ctitle">想要“记得住、能连续干活”的完整工作台？</div>
+        <p>ScoreH 负责本地推理；搭配 <b>凌美核心</b>：记住每次对话、连续规划、调用工具，账号与团队工作台也在那里。先启动 ScoreH 服务，再在凌美核心「本地主力引擎」选择 <b>ScoreH</b> 即可关联。</p>
+        <div class="cnote">建议使用凌美核心 0.1.0 稳定版（含 ScoreH 后端）；不会自动下载或静默安装。ScoreH 本地聊天/批量仍可独立免费使用。</div>
+      </div>
+      <a class="cta" href="https://www.gx.link/lm/" target="_blank" rel="noopener noreferrer">获取凌美核心 →</a>
+    </div>
+
+    <div class="status" id="status"><span class="dot" id="dot"></span><span id="stext">未启动</span></div>
+    <div class="hint">提示：默认 = GPU 独占 fast + 量化主干（最快配置，需先停其它推理引擎）。显存不足时自动回退 lowvram 与其它引擎共存。聊天界面将在本窗口内打开。 官网 <a href="https://www.gx.link" target="_blank" rel="noopener">www.gx.link</a> · © 2026 大连圣核科技有限公司</div>
+  </div>
+
+  <!-- 左下角 GX 账号入口：未登录显示登录 / 注册，已登录显示头像与用户名 -->
+  <div class="accountDock" id="accountDock">
+    <button class="accountBtn" id="accountBtn" type="button" aria-haspopup="dialog" aria-controls="accountModal">
+      <span class="ava" id="accountAva" aria-hidden="true">GX</span>
+      <span class="aname" id="accountName">登录 / 注册 GX 账号</span>
+      <span class="adot" id="accountDot" aria-hidden="true"></span>
+      <span class="ache" aria-hidden="true">›</span>
+    </button>
+  </div>
+
+  <!-- GX 账号：登录 / 注册 / 已登录资料 -->
+  <div class="accountModal" id="accountModal" role="dialog" aria-modal="true" aria-labelledby="accountTitle">
+    <div class="accountCard" role="document">
+      <button class="accountClose" id="accountClose" type="button" aria-label="关闭账号面板">×</button>
+      <div class="accountHead">
+        <h3 id="accountTitle">GX 账号</h3>
+        <div class="accountSub">GX星云 · ScoreH 账号服务</div>
+      </div>
+      <div class="accountNotice" id="accountNotice" role="status" aria-live="polite" hidden></div>
+
+      <div class="accountTabs" id="accountTabs" role="tablist" aria-label="GX 账号">
+        <button type="button" role="tab" id="accountTabLogin" aria-selected="true" aria-controls="loginPane">登录</button>
+        <button type="button" role="tab" id="accountTabRegister" aria-selected="false" aria-controls="registerPane">注册</button>
+      </div>
+
+      <form class="accountPane" id="loginPane" role="tabpanel" aria-labelledby="accountTabLogin" novalidate>
+        <div class="afield">
+          <label for="loginAccount">账号/邮箱</label>
+          <input id="loginAccount" name="login" type="text" autocomplete="username"
+                 autocapitalize="off" spellcheck="false" placeholder="用户名或邮箱">
+        </div>
+        <div class="afield">
+          <label for="loginPassword">密码</label>
+          <input id="loginPassword" name="password" type="password" autocomplete="current-password"
+                 placeholder="输入密码">
+        </div>
+        <div class="afield">
+          <label for="loginCode">两步验证码（选填）</label>
+          <input id="loginCode" name="code" type="text" inputmode="numeric" autocomplete="one-time-code"
+                 placeholder="如已开启两步验证，请填写验证码">
+        </div>
+        <div class="aerr" id="loginError" role="alert"></div>
+        <div class="aretry" id="loginRetryHint" style="margin:2px 0 6px;font-size:11.5px;line-height:1.5;opacity:.72">
+          登录失败会保留账号；可修改用户名/邮箱与密码后重新点击登录，无需关闭窗口。</div>
+        <button class="primary asubmit" id="loginSubmit" type="submit">登录</button>
+        <div class="alinkrow">
+          <button class="linkbtn" id="loginToRegister" type="button">还没有账号？注册</button>
+        </div>
+        <details class="alinkbox" id="linkDetails">
+          <summary>已登录凌美核心？用关联码登录</summary>
+          <div class="afield">
+            <label for="linkCode">凌美核心生成的关联码</label>
+            <input id="linkCode" name="link_code" type="text" autocomplete="one-time-code"
+                   autocapitalize="characters" spellcheck="false" maxlength="16"
+                   placeholder="在凌美核心「关联 ScoreH」处获取，如 ABCD-EFGH">
+          </div>
+          <div class="aerr" id="linkError" role="alert"></div>
+          <button class="ghost asubmit" id="linkSubmit" type="button">使用关联码登录</button>
+        </details>
+      </form>
+
+      <form class="accountPane" id="registerPane" role="tabpanel" aria-labelledby="accountTabRegister" novalidate hidden>
+        <div class="aregintro">GX星云当前开放注册，填写邮箱即可，无需邀请码；注册后需查收验证邮件（未验证不能发帖）。</div>
+        <div class="afield">
+          <label for="regUsername">用户名（2–20 个字符）</label>
+          <input id="regUsername" name="username" type="text" autocomplete="username"
+                 autocapitalize="off" spellcheck="false" placeholder="2–20 个字符">
+        </div>
+        <div class="afield">
+          <label for="regEmail">邮箱</label>
+          <input id="regEmail" name="email" type="email" autocomplete="email"
+                 autocapitalize="off" spellcheck="false" placeholder="用于验证与找回账号">
+        </div>
+        <div class="afield">
+          <label for="regPassword">密码（至少 8 位，含字母和数字）</label>
+          <input id="regPassword" name="password" type="password" autocomplete="new-password"
+                 placeholder="至少 8 位，同时包含字母和数字">
+        </div>
+        <div class="afield">
+          <label for="regPasswordConfirm">确认密码</label>
+          <input id="regPasswordConfirm" name="password_confirm" type="password"
+                 autocomplete="new-password" placeholder="再次输入密码">
+        </div>
+        <div class="afield">
+          <label for="regInvite">邀请码（选填，仅站点要求时填写）</label>
+          <input id="regInvite" name="invite" type="text" autocomplete="off"
+                 autocapitalize="off" spellcheck="false" placeholder="没有邀请码可留空">
+        </div>
+        <div class="aagrees">
+          <div class="aagree">
+            <input id="regAgreeTerms" type="checkbox" aria-required="true">
+            <label for="regAgreeTerms">我已阅读并同意 <a href="https://www.gx.link/bbs/terms" target="_blank" rel="noopener noreferrer">《GX星云协议》</a></label>
+          </div>
+          <div class="aagree">
+            <input id="regAgreePrivacy" type="checkbox" aria-required="true">
+            <label for="regAgreePrivacy">我已阅读并同意 <a href="https://www.gx.link/bbs/privacy" target="_blank" rel="noopener noreferrer">《个人信息处理规则》</a></label>
+          </div>
+          <div class="aagree">
+            <input id="regAgreeContent" type="checkbox" aria-required="true">
+            <label for="regAgreeContent">我已阅读并同意 <a href="https://www.gx.link/bbs/terms#content" target="_blank" rel="noopener noreferrer">《GX星云内容规范》</a></label>
+          </div>
+        </div>
+        <div class="aerr" id="regError" role="alert"></div>
+        <button class="primary asubmit" id="regSubmit" type="submit">创建账号</button>
+        <div class="alinkrow">
+          <button class="linkbtn" id="regToLogin" type="button">已有账号？登录</button>
+        </div>
+      </form>
+
+      <div class="accountPane" id="profilePane" role="tabpanel" hidden>
+        <div class="aprofile">
+          <div class="ava avaBig" id="profileAva" aria-hidden="true">G</div>
+          <div class="aprofilemeta">
+            <div class="aprofilename" id="profileName">—</div>
+            <div class="aprofilesub">GX星云账号</div>
+          </div>
+        </div>
+        <div class="akv">
+          <div class="kv"><span class="k">用户组</span><span class="v" id="profileGroup">—</span></div>
+          <div class="kv"><span class="k">Cor 余额</span><span class="v" id="profileCor">—</span></div>
+          <div class="kv"><span class="k">账号 ID</span><span class="v" id="profileId">—</span></div>
+        </div>
+        <div class="aoffline" id="profileOffline" role="status" hidden>当前处于离线状态：可查看本地账号资料，登录、刷新与批量任务等在线能力可能暂不可用。</div>
+        <div class="asupport">
+          <p><b>ScoreH 是免费本地引擎；完整能力在凌美核心。</b>想要记忆、Agent 工作台、团队协作与完整账号？请使用凌美核心（0.1.0 稳定版）；启动 ScoreH 后在凌美核心「本地主力引擎」选择 ScoreH 即可关联。<a href="https://www.gx.link/lm/" target="_blank" rel="noopener noreferrer">获取凌美核心 →</a></p>
+          <p>支持 GX_LINK：GX星云 Cor 是站内支持/消费入口（当前不包含 ScoreH 专属权益）；ScoreH 本地推理不强制付费，不单独售卖 Pro / 云同步。与凌美核心同时登录：两边各用独立设备 Key，不会互相顶号；同一 GX 账号最多 5 把有效 Key，可在 <a href="https://www.gx.link/bbs/cor" target="_blank" rel="noopener noreferrer">GX星云 /cor</a> 管理。</p>
+        </div>
+        <div class="abatch">批量任务队列在聊天界面（左下角菜单 / 账号面板）使用。</div>
+        <div class="accountActions">
+          <button class="ghost" id="profileRefresh" type="button">刷新状态</button>
+          <button class="ghost danger" id="profileLogout" type="button">退出登录</button>
+        </div>
+      </div>
+
+      <div class="accountFoot">
+        <div>只与 GX星云通信，密码不保存；本地对话/推理仍在本机。</div>
+        <div>账号服务地址：<a href="https://www.gx.link/bbs/" target="_blank" rel="noopener noreferrer">https://www.gx.link/bbs/</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- 版本信息页（设置 → 版本信息） -->
+  <div class="about" id="about" role="dialog" aria-modal="true" aria-label="版本信息">
+    <div class="aboutcard">
+      <img class="alogo" id="a_logo" alt="ScoreH">
+      <h3>ScoreH</h3>
+      <div class="aver ver" id="a_ver">v—</div>
+      <div class="akv">
+        <div class="kv"><span class="k">模型</span><span class="v" id="a_model">Qwen4-35B-A3B · 本地推理</span></div>
+        <div class="kv"><span class="k">后端</span><span class="v" id="a_backend">—</span></div>
+        <div class="kv"><span class="k">模型许可</span><span class="v">Apache License 2.0</span></div>
+        <div class="kv"><span class="k">版权</span><span class="v">© 2026 大连圣核科技有限公司</span></div>
+        <div class="kv"><span class="k">官网</span><span class="v"><a href="https://www.gx.link" target="_blank" rel="noopener">www.gx.link</a></span></div>
+      </div>
+      <div class="alegal">Qwen4-35B-A3B © Qwen team, Alibaba Cloud · Apache-2.0（量化：Unsloth）。ScoreH 与 Qwen 无关联、未获背书；第三方许可见安装目录的 LICENSES/ 与 THIRD_PARTY_NOTICES.md。</div>
+      <button class="ghost aclose" onclick="closeAbout()">关闭</button>
+    </div>
+  </div>
+
+<script>
+  const api = () => (window.pywebview ? window.pywebview.api : null);
+  const $ = (id) => document.getElementById(id);
+  let pollTimer = null;
+  let pendingChat = false;
+  let lastSt = null;
+
+  function setStatus(text, cls) {
+    $("stext").textContent = text;
+    $("dot").className = "dot" + (cls ? " " + cls : "");
+  }
+  function cfg() {
+    return { backend: $("backend").value, port: parseInt($("port").value, 10) || 8765,
+   ctx: Math.min(1048576, Math.max(0, parseInt($("ctx").value, 10) || 0)), mmvq: $("mmvq").checked,
+             mmvq_shared: $("mmvq_shared").checked,
+             kv_fmt: $("kv_fmt").value, dsh_compat: $("dsh_compat").checked,
+             prefill_chunk: parseInt($("prefill_chunk").value, 10),
+             kv_offload: $("kv_offload").checked,
+             kv_resident: parseInt($("kv_resident").value, 10) || 32768 };
+  }
+  const CFG_KEY = "scoreh.cfg.v6";   // v6: default prefill_chunk 1024 + kv_resident 32768
+                                     // (round2 chunk 1024). v5 and older saves still carry
+                                     // the 512 / 64 / 65536 defaults and must not override
+                                     // them. v4 set ctx 1048576 (1M window; the KV grows
+                                     // as needed past GRAPH_KV_PREALLOC) so v3/older
+                                     // 40960 / 24576 saves cannot override it either.
+  // Keep in sync with desktop/gui_webview.py::_BEST_DEFAULTS (tests assert both).
+  const BEST_DEFAULTS = { backend: "fast", port: 8765, ctx: 1048576, mmvq: true, mmvq_shared: false,
+                          kv_fmt: "f16", dsh_compat: true, prefill_chunk: 1024,
+                          kv_offload: true, kv_resident: 32768 };
+  const PROFILE_KEY = "scoreh.profile.v1";   // offline fallback for 保存配置/读取配置
+  let runningCfg = null;   // settings the live server was started with (dirty detection)
+  function saveCfg() { try { localStorage.setItem(CFG_KEY, JSON.stringify(cfg())); } catch (e) {} }
+  function loadCfg() {
+    try {
+      const c = JSON.parse(localStorage.getItem(CFG_KEY) || "{}");
+      if (c.backend) $("backend").value = c.backend;
+      if (c.port) $("port").value = c.port;
+      if (c.ctx) $("ctx").value = c.ctx;
+      if (c.mmvq !== undefined) $("mmvq").checked = !!c.mmvq;
+      if (c.mmvq_shared !== undefined) $("mmvq_shared").checked = !!c.mmvq_shared;
+      if (c.kv_fmt) $("kv_fmt").value = c.kv_fmt;
+      if (c.dsh_compat !== undefined) $("dsh_compat").checked = !!c.dsh_compat;
+      if (c.prefill_chunk !== undefined) $("prefill_chunk").value = c.prefill_chunk;
+      if (c.kv_offload !== undefined) $("kv_offload").checked = !!c.kv_offload;
+      if (c.kv_resident) $("kv_resident").value = c.kv_resident;
+    } catch (e) {}
+  }
+  function _asInt(v, d, lo, hi) {
+    const n = parseInt(v, 10);
+    if (!Number.isFinite(n)) return d;
+    return Math.max(lo, Math.min(hi, n));
+  }
+  function _asBool(v, d) {
+    if (typeof v === "boolean") return v;
+    if (v === 0 || v === 1) return !!v;
+    return d;
+  }
+  function setForm(c) {
+    if (!c || typeof c !== "object") return false;
+    const be = $("backend");
+    if (c.backend !== undefined && Array.from(be.options).some((o) => o.value === String(c.backend)))
+      be.value = String(c.backend);
+    const kf = $("kv_fmt");
+    if (c.kv_fmt !== undefined && Array.from(kf.options).some((o) => o.value === String(c.kv_fmt)))
+      kf.value = String(c.kv_fmt);
+    $("port").value = _asInt(c.port, BEST_DEFAULTS.port, 1, 65535);
+$("ctx").value = _asInt(c.ctx, BEST_DEFAULTS.ctx, 0, 1048576);
+    $("mmvq").checked = _asBool(c.mmvq, BEST_DEFAULTS.mmvq);
+    $("mmvq_shared").checked = _asBool(c.mmvq_shared, BEST_DEFAULTS.mmvq_shared);
+    $("dsh_compat").checked = _asBool(c.dsh_compat, BEST_DEFAULTS.dsh_compat);
+    $("prefill_chunk").value = _asInt(c.prefill_chunk, BEST_DEFAULTS.prefill_chunk, 0, 65536);
+    $("kv_offload").checked = _asBool(c.kv_offload, BEST_DEFAULTS.kv_offload);
+    $("kv_resident").value = _asInt(c.kv_resident, BEST_DEFAULTS.kv_resident, 2048, 1 << 20);
+    return true;
+  }
+  function sameCfg(a, b) {
+    if (!a || !b) return false;
+    return ["backend", "port", "ctx", "mmvq", "mmvq_shared", "kv_fmt", "dsh_compat",
+            "prefill_chunk", "kv_offload", "kv_resident"].every((k) => a[k] === b[k]);
+  }
+  function syncDirty() {
+    const running = !!(lastSt && lastSt.running);
+    const dirty = !!(running && runningCfg && !sameCfg(cfg(), runningCfg));
+    const row = $("applyRow"); if (row) row.style.display = dirty ? "" : "none";
+    const btn = $("applySettings"); if (btn) btn.disabled = !dirty;
+    if (dirty) setStatus("运行中 · 设置已修改，点「应用设置（重启服务）」后生效", "busy");
+    return dirty;
+  }
+  async function refreshProfileButtons() {
+    let has = false;
+    if (api()) {
+      try { const r = await api().load_profile(); if (r && r.found) has = true; } catch (e) {}
+    }
+    if (!has) {
+      try { has = !!localStorage.getItem(PROFILE_KEY); } catch (e) {}
+    }
+    $("loadProfile").disabled = !has;
+  }
+  async function isLiveRunning() {
+    if (api()) {
+      try {
+        const st = await api().get_status();
+        if (st) { lastSt = st; return !!st.running; }
+      } catch (e) {}
+    }
+    return !!(lastSt && lastSt.running);
+  }
+  async function applySettings() {
+    if (!api()) { setStatus("bridge 未就绪", "err"); return; }
+    if (await isLiveRunning()) {
+      setStatus("正在应用设置：重启服务…（约数十秒）", "busy");
+      $("applySettings").disabled = true; $("start").disabled = true; $("stop").disabled = true;
+      try { await api().stop_server(); } catch (e) {}
+      runningCfg = null; lastSt = null; pendingChat = false;
+      await new Promise((resolve) => setTimeout(resolve, 700));
+    }
+    await doStart();
+  }
+  async function doResetDefaults() {
+    let d = BEST_DEFAULTS;
+    if (api()) {
+      try {
+        const r = await api().best_defaults();
+        if (r && typeof r === "object" && r.backend) d = r;
+      } catch (e) {}
+    }
+    setForm(d); saveCfg();
+    if (api() && await isLiveRunning()) {
+      setStatus("已恢复最佳设置，正在重启服务以生效…", "busy");
+      await applySettings();
+    } else {
+      setStatus("已恢复最佳设置；点「启动服务」后生效", "ok");
+      syncDirty();
+    }
+  }
+  async function doSaveProfile() {
+    const c = cfg();
+    const now = new Date().toISOString();
+    let ok = false, where = "", err = "";
+    if (api()) {
+      try {
+        const r = await api().save_profile(c);
+        if (r && r.ok) { ok = true; where = r.path || "用户配置"; }
+        else if (r && r.error) err = r.error;
+      } catch (e) { err = String(e); }
+    }
+    try {
+      localStorage.setItem(PROFILE_KEY, JSON.stringify({ saved_at: now, settings: c }));
+      if (!ok) where = "浏览器本地（文件写入回退）";
+      ok = true;
+    } catch (e) { if (!ok) err = err || String(e); }
+    saveCfg();
+    if (ok) setStatus("已保存当前配置" + (where ? " → " + where : "") + (err ? "（文件不可写：" + err + "）" : ""), "ok");
+    else setStatus("保存配置失败：" + (err || "未知错误"), "err");
+    await refreshProfileButtons();
+  }
+  async function doLoadProfile() {
+    let c = null, savedAt = "", err = "";
+    if (api()) {
+      try {
+        const r = await api().load_profile();
+        if (r && r.ok && r.settings) { c = r.settings; savedAt = r.saved_at || ""; }
+        else if (r && r.found && r.error) err = r.error;
+      } catch (e) { err = String(e); }
+    }
+    if (!c) {
+      try {
+        const raw = JSON.parse(localStorage.getItem(PROFILE_KEY) || "null");
+        if (raw && raw.settings) { c = raw.settings; savedAt = raw.saved_at || ""; }
+      } catch (e) {}
+    }
+    if (!c) {
+      setStatus("还没有可读取的保存配置；请先点「保存配置」" + (err ? "（" + err + "）" : ""), "err");
+      return;
+    }
+    setForm(c); saveCfg();
+    const when = savedAt ? "（" + savedAt + "）" : "";
+    if (api() && await isLiveRunning()) {
+      setStatus("已读取配置" + when + "，正在重启服务以生效…", "busy");
+      await applySettings();
+    } else {
+      setStatus("已读取配置" + when + "；点「启动服务」后生效", "ok");
+      syncDirty();
+    }
+  }
+  function fmtCtx(n) {
+    if (!n) return "—";
+    if (n >= 1048576) return (n / 1048576).toFixed(n % 1048576 ? 1 : 0) + "M";
+    if (n >= 1024) return Math.round(n / 1024) + "K";
+    return String(n);
+  }
+  function fmtUptime(s) {
+    s = Math.max(0, Math.floor(s || 0));
+    const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), x = s % 60;
+    return (h ? h + ":" : "") + String(m).padStart(2, "0") + ":" + String(x).padStart(2, "0");
+  }
+  function renderMetrics(st) {
+    const g = st.gpu || {}, gen = st.gen || {};
+    const tok = (gen.tok_s == null) ? null : Number(gen.tok_s);
+    $("m_tok").textContent = tok == null ? "—" : tok.toFixed(1);
+    $("b_tok").style.width = Math.min(100, (tok || 0) / 200 * 100) + "%";
+    $("m_vram").textContent = g.total_gb ? g.used_gb.toFixed(1) : "—";
+    $("m_vram_u").textContent = g.total_gb
+      ? "/ " + g.total_gb.toFixed(1) + " GB · " + Math.round(g.pct || 0) + "%" : "GB";
+    $("b_vram").style.width = Math.min(100, g.pct || 0) + "%";
+    $("m_ctx").textContent = fmtCtx(st.context_length);
+    $("m_ctx_u").textContent = st.context_length ? "可扩展" : "未加载";
+    $("b_ctx").style.width = st.context_length ? 100 : 0;
+    $("m_up").textContent = fmtUptime(st.uptime_s);
+    $("b_up").style.width = st.running ? 100 : 0;
+    $("m_model").textContent = st.model || "未加载";
+    $("s_gpu").textContent = g.name || "—";
+    $("s_vram").textContent = g.total_gb
+      ? g.used_gb.toFixed(1) + " / " + g.total_gb.toFixed(1) + " GB" : "—";
+    $("s_model").textContent = st.model || "—";
+    $("s_backend").textContent = st.backend || "—";
+    $("s_port").textContent = st.port || "—";
+    $("s_ver").textContent = st.version ? "v" + st.version : "—";
+    $("ver").textContent = "v" + (st.version || "—");
+  }
+  async function doStart() {
+    if (!api()) { setStatus("bridge 未就绪", "err"); return; }
+    saveCfg();
+    runningCfg = cfg();
+    // Make dirty detection immediate (don't wait for the first poll tick):
+    // the process is spawned synchronously by start_server and /health fills
+    // in ready/port shortly after.
+    lastSt = Object.assign({}, lastSt || {}, { running: true, ready: false,
+      port: runningCfg.port, url: "http://127.0.0.1:" + runningCfg.port + "/" });
+    $("start").disabled = true; $("stop").disabled = true;
+    setStatus("正在启动…（首次加载权重需数十秒）", "busy");
+    try {
+      const r = await api().start_server(cfg());
+      if (r && r.note) setStatus(r.note, "busy");
+    } catch (e) { setStatus("启动失败: " + e, "err"); $("start").disabled = false; }
+    startPoll();
+  }
+  async function doStop() {
+    if (!api()) return;
+    setStatus("卸载中…（释放显存/内存）", "busy");
+    try { await api().stop_server(); } catch (e) {}
+    setStatus("已卸载 · 服务已停止", "");
+    runningCfg = null;
+    $("applyRow").style.display = "none";
+    $("start").disabled = false; $("stop").disabled = true; $("chat").disabled = false;
+  }
+  async function doChat() {
+    if (!api()) { window.open("http://127.0.0.1:" + cfg().port + "/"); return; }
+    const st = await api().get_status();
+    if (!st.running) {
+      // Clicking chat should just work: start the (single, GUI-owned) server
+      // once and enter the chat as soon as it is ready.  start_server is
+      // idempotent and adopts an already-running external server.
+      setStatus("正在启动服务，就绪后自动进入聊天…", "busy");
+      try {
+        const r = await api().start_server(cfg());
+        if (r && r.note) setStatus(r.note, "busy");
+      } catch (e) {
+        setStatus("启动失败: " + e, "err");
+        return;
+      }
+      pendingChat = true;
+      startPoll();
+      return;
+    }
+    if (!st.ready) { pendingChat = true; setStatus("服务启动中——就绪后自动切入聊天…", "busy"); startPoll(); return; }
+    goChat(st.port);
+  }
+  function goChat(port) { window.location.href = "http://127.0.0.1:" + (port || cfg().port) + "/"; }
+  async function tick() {
+    if (!api()) return;
+    let st; try { st = await api().get_status(); } catch (e) { return; }
+    lastSt = st;
+    renderMetrics(st);
+    if (!st.running) runningCfg = null;
+    if (st.ready) {
+      setStatus("运行中 · " + st.url, "ok");
+      $("stop").disabled = false; $("chat").disabled = false;
+      if (pendingChat) { pendingChat = false; goChat(st.port); }
+    } else if (st.running) {
+      setStatus(st.note ? (st.note + " · 启动中…") : "启动中…（加载权重）", "busy");
+      $("stop").disabled = false;
+    } else {
+      setStatus(st.error ? ("异常退出：" + st.error) : "未启动", st.error ? "err" : "");
+      $("start").disabled = false; $("stop").disabled = true;
+    }
+    syncDirty();
+  }
+  function startPoll() {
+    if (pollTimer) return;
+    pollTimer = setInterval(tick, 1000);
+    tick();
+  }
+
+  /* ================= 外链：交给系统浏览器（WebView2 不处理 target="_blank"） ================= */
+  function errToText(e) {
+    if (e === undefined || e === null || e === "") return "";
+    if (typeof e === "string") return e.replace(/^Error:\s*/i, "").trim();
+    if (typeof e === "object") {
+      const v = e.message || e.error || e.detail || e.code;
+      if (typeof v === "string") return v.replace(/^Error:\s*/i, "").trim();
+    }
+    return String(e);
+  }
+  function showToast(text, ms) {
+    const el = $("toast");
+    if (!el) return;
+    el.textContent = text;
+    el.classList.add("show");
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => { el.classList.remove("show"); toastTimer = null; }, ms || 3200);
+  }
+  function openExternalUrl(url) {
+    const b = api();
+    // 2026-12-26：WebView2 里 window.open 是 no-op；bridge 未就绪/失败时绝不能静默。
+    // 先等 bridge（最多 2.5s），失败或超时都给出可见提示 + 可手动访问的 URL。
+    const isWebView = !!(window.chrome && window.chrome.webview);
+    const manual = (why) => showToast((why ? why + "；" : "") + "请手动在系统浏览器打开：" + url, 8000);
+    const invoke = (apiObj) => {
+      let pending;
+      try {
+        pending = apiObj.open_external(url);
+      } catch (e) {
+        manual("无法在系统浏览器打开链接：" + (errToText(e) || "未知错误"));
+        return;
+      }
+      let done = false;
+      const timer = setTimeout(() => {
+        if (done) return;
+        done = true;
+        manual("等待系统浏览器响应超时");
+      }, 5000);
+      Promise.resolve(pending).then((r) => {
+        if (done) return;
+        done = true; clearTimeout(timer);
+        if (r && r.ok === false) manual("无法在系统浏览器打开链接：" + (errToText(r.error) || "未知错误"));
+        else showToast("已请求在系统浏览器打开：" + url + "（若未弹出，请手动访问）", 5000);
+      }).catch((e) => {
+        if (done) return;
+        done = true; clearTimeout(timer);
+        manual("无法在系统浏览器打开链接：" + (errToText(e) || "未知错误"));
+      });
+    };
+    if (b && typeof b.open_external === "function") { invoke(b); return; }
+    if (!isWebView) { window.open(url, "_blank", "noopener"); return; }
+    let tries = 0;
+    const wait = setInterval(() => {
+      tries++;
+      const bb = api();
+      if (bb && typeof bb.open_external === "function") {
+        clearInterval(wait); invoke(bb);
+      } else if (tries >= 5) {
+        clearInterval(wait);
+        manual("系统浏览器桥接尚未就绪");
+      }
+    }, 500);
+  }
+  // 捕获阶段统一处理页面及动态创建的所有 http/https 链接；javascript:/file: 等不拦截。
+  document.addEventListener("click", (e) => {
+    const t = e.target;
+    const a = t && typeof t.closest === "function" ? t.closest("a[href]") : null;
+    if (!a) return;
+    const raw = (a.getAttribute("href") || "").trim();
+    if (!raw) return;
+    let u;
+    try { u = new URL(raw, window.location.href); } catch (err) { return; }
+    if (u.protocol !== "http:" && u.protocol !== "https:") return;
+    e.preventDefault();
+    openExternalUrl(u.href);
+  }, true);
+
+  /* ================= GX 账号：左下角入口 + 登录 / 注册 / 资料弹窗 ================= */
+  const ACCOUNT = { status: null, view: "login", busy: false, lastFocus: null };
+  let accountSeq = 0;
+  let loginAttemptSeq = 0;
+  let toastTimer = null;
+  let accountInitStarted = false;
+
+  function hasAccountBridge() {
+    const b = api();
+    return !!(b && typeof b.account_status === "function");
+  }
+  function statusUser(st) {
+    return st && typeof st === "object" && st.user && typeof st.user === "object" ? st.user : null;
+  }
+  function isLoggedIn(st) {
+    return !!(st && st.connected && statusUser(st));
+  }
+  function isAuthExpired(st) {
+    if (!st || typeof st !== "object") return false;
+    const flag = st.auth_expired;
+    if (flag === true || flag === 1 || flag === "true" || flag === "auth_expired") return true;
+    return /auth[_\s-]?expired|登录已过期|登录过期|登录已失效|会话已过期|会话失效/i.test(errToText(st.error));
+  }
+  function accountErrorText(err) {
+    const s = errToText(err);
+    if (!s) return "";
+    if (/auth[_\s-]?expired/i.test(s)) return "登录状态已过期，请重新登录。";
+    return s;
+  }
+  function accountUserName(u) {
+    const raw = u && (u.username || u.name || u.display_name);
+    const s = (typeof raw === "string" || typeof raw === "number") ? String(raw).trim() : "";
+    return s || "GX 用户";
+  }
+  function accountGroup(u) {
+    const g = u && u.group;
+    if (typeof g === "string" && g.trim()) return g.trim();
+    if (Array.isArray(g)) {
+      const names = g.map((x) => {
+        if (typeof x === "string") return x.trim();
+        const n = x && (x.name || x.title || x.label);
+        return typeof n === "string" ? n.trim() : "";
+      }).filter(Boolean);
+      if (names.length) return names.join(" / ");
+    }
+    if (g && typeof g === "object") {
+      const n = g.name || g.title || g.label || g.display_name;
+      if (typeof n === "string" && n.trim()) return n.trim();
+    }
+    return "—";
+  }
+  function accountCor(st, u) {
+    const cor = st && st.cor && typeof st.cor === "object" ? st.cor : null;
+    let v = cor && cor.balance !== undefined && cor.balance !== null ? cor.balance : undefined;
+    if (v === undefined && u && u.credits !== undefined && u.credits !== null) v = u.credits;
+    if (typeof v === "number" && Number.isFinite(v)) return String(v);
+    if (typeof v === "string" && v.trim()) return v.trim();
+    return "—";
+  }
+  function accountId(u) {
+    const v = u ? u.id : undefined;
+    if (typeof v === "number" && Number.isFinite(v)) return String(v);
+    if (typeof v === "string" && v.trim()) return v.trim();
+    return "—";
+  }
+  // 只允许 GX星云 域名的 HTTPS 头像，避免账号面板向第三方发起请求。
+  function gxAvatarUrl(raw) {
+    if (typeof raw !== "string") return "";
+    const s = raw.trim();
+    if (!s || s.length > 2048) return "";
+    try {
+      const u = new URL(s, window.location.href);
+      if (u.protocol !== "https:") return "";
+      const h = u.hostname.toLowerCase();
+      if (h !== "gx.link" && !h.endsWith(".gx.link")) return "";
+      return u.href;
+    } catch (e) { return ""; }
+  }
+  function paintAvatar(box, user, fallback) {
+    if (!box) return;
+    const name = user ? accountUserName(user) : "";
+    const ch = Array.from(name)[0] || fallback || "G";
+    const url = user ? gxAvatarUrl(user.avatar) : "";
+    box.textContent = "";
+    if (url) {
+      const img = document.createElement("img");
+      img.alt = "";
+      img.referrerPolicy = "no-referrer";
+      img.decoding = "async";
+      img.src = url;
+      img.addEventListener("error", () => { box.textContent = ch.toUpperCase(); });
+      box.appendChild(img);
+    } else {
+      box.textContent = ch.toUpperCase();
+    }
+  }
+  function renderAccountDock() {
+    const btn = $("accountBtn"), ava = $("accountAva"), name = $("accountName");
+    if (!btn || !ava || !name) return;
+    const st = ACCOUNT.status, logged = isLoggedIn(st), u = statusUser(st);
+    paintAvatar(ava, logged ? u : null, "GX");
+    if (logged) {
+      const label = accountUserName(u);
+      name.textContent = label;
+      btn.classList.add("logged");
+      btn.classList.toggle("offline", st.online === false);
+      btn.title = "GX 账号：" + label + (st.online === false ? "（离线）" : "") + " · 点击查看";
+      btn.setAttribute("aria-label", "GX 账号：" + label);
+    } else {
+      name.textContent = "登录 / 注册 GX 账号";
+      btn.classList.remove("logged", "offline");
+      btn.title = "登录 / 注册 GX 账号";
+      btn.setAttribute("aria-label", "登录 / 注册 GX 账号");
+    }
+  }
+  function isAccountOpen() {
+    return $("accountModal").classList.contains("open");
+  }
+  function setAccountNotice(text, kind) {
+    const el = $("accountNotice");
+    if (!el) return;
+    const msg = text == null ? "" : String(text);
+    if (!msg) {
+      el.textContent = "";
+      el.className = "accountNotice";
+      el.hidden = true;
+      return;
+    }
+    el.textContent = msg;
+    el.className = "accountNotice on " + (kind || "info");
+    el.hidden = false;
+  }
+  function setLoginError(msg) { $("loginError").textContent = msg || ""; }
+  function setLinkError(msg) { const el = $("linkError"); if (el) el.textContent = msg || ""; }
+  function setRegError(msg) { $("regError").textContent = msg || ""; }
+  function failLogin(msg, focusId) {
+    setLoginError(msg);
+    const el = focusId ? $(focusId) : null;
+    if (el) el.focus();
+  }
+  // 2026-12-26：登录失败按类别给出如实、可操作的提示；不把网络/服务故障说成密码错。
+  function loginFailureText(r, fallback) {
+    const kind = String((r && r.kind) || "");
+    const hints = {
+      bad_credentials: "请检查用户名/邮箱和密码后重新输入。",
+      bad_username: "请检查用户名/邮箱后重新输入。",
+      bad_password: "请重新输入密码后重试。",
+      network: "请检查网络连接（或稍后）重试；已保留你输入的账号与密码。",
+      rate_limited: "请稍等片刻后重试；已保留你输入的内容。",
+      server: "GX星云服务器暂时不可用，请稍后重试；已保留你输入的内容。",
+      timeout: "登录请求超时：请检查网络连接后重试；已保留你输入的内容。",
+      two_factor: "请重新输入两步验证码后重试。",
+      email_unverified: "请先查收验证邮件并完成验证后再登录。",
+      account_restricted: "该账号已被限制登录，请联系 GX星云管理员。",
+      local_storage: "请检查本机账号目录的写入权限后重试。",
+      invalid_input: "请检查用户名/邮箱与密码的填写后重试。",
+    };
+    let msg = String((r && r.error) || fallback || "登录未完成，请稍后重试。").trim();
+    const h = hints[kind] || "请检查输入或网络后重试。";
+    if (!/重新输入|重试|重新登录|检查/.test(msg)) msg += " " + h;
+    return msg;
+  }
+  function failReg(msg, focusId) {
+    setRegError(msg);
+    const el = focusId ? $(focusId) : null;
+    if (el) el.focus();
+  }
+  function setAuthBusy(busy, which) {
+    ACCOUNT.busy = !!busy;
+    const lbtn = $("loginSubmit"), rbtn = $("regSubmit");
+    lbtn.disabled = !!busy;
+    rbtn.disabled = !!busy;
+    $("loginToRegister").disabled = !!busy;
+    $("regToLogin").disabled = !!busy;
+    const kbtn = $("linkSubmit");
+    if (kbtn) kbtn.disabled = !!busy;
+    $("accountTabLogin").disabled = !!busy;
+    $("accountTabRegister").disabled = !!busy;
+    lbtn.textContent = (busy && which === "login") ? "登录中…" : "登录";
+    rbtn.textContent = (busy && which === "register") ? "创建中…" : "创建账号";
+  }
+  function setRefreshBusy(busy) {
+    const btn = $("profileRefresh");
+    if (!btn) return;
+    btn.disabled = !!busy;
+    btn.textContent = busy ? "刷新中…" : "刷新状态";
+  }
+  function setAccountView(view) {
+    if (view !== "login" && view !== "register" && view !== "profile") view = "login";
+    ACCOUNT.view = view;
+    const panes = { login: "loginPane", register: "registerPane", profile: "profilePane" };
+    Object.keys(panes).forEach((k) => {
+      const el = $(panes[k]);
+      if (el) el.hidden = k !== view;
+    });
+    $("accountTabs").hidden = view === "profile";
+    $("accountTabLogin").classList.toggle("on", view === "login");
+    $("accountTabRegister").classList.toggle("on", view === "register");
+    $("accountTabLogin").setAttribute("aria-selected", view === "login" ? "true" : "false");
+    $("accountTabRegister").setAttribute("aria-selected", view === "register" ? "true" : "false");
+  }
+  function switchAuthTab(tab) {
+    setAccountNotice("", "");
+    setLoginError(""); setRegError("");
+    setAccountView(tab === "register" ? "register" : "login");
+    const target = tab === "register" ? $("regUsername") : $("loginAccount");
+    if (target) target.focus();
+  }
+  function clearSecretInputs() {
+    ["loginPassword", "loginCode", "regPassword", "regPasswordConfirm", "linkCode"].forEach((id) => {
+      const el = $(id);
+      if (el) el.value = "";
+    });
+  }
+  function renderAccountProfile(st) {
+    const u = statusUser(st) || {};
+    const offline = !!(st && st.online === false);
+    paintAvatar($("profileAva"), u, "G");
+    $("profileName").textContent = accountUserName(u);
+    $("profileGroup").textContent = accountGroup(u);
+    // 离线时 cor 只是上次缓存，不能当作当前余额展示。
+    $("profileCor").textContent = offline ? "离线 · 余额未知" : accountCor(st, u);
+    $("profileId").textContent = accountId(u);
+    $("profileOffline").hidden = !offline;
+  }
+  function accountStatusFromRegister(acc) {
+    if (!acc || typeof acc !== "object") return null;
+    if (isLoggedIn(acc)) return Object.assign({}, acc, { ok: true });
+    if (acc.connected === false || acc.connected === true) return null;
+    if (acc.user && typeof acc.user === "object") {
+      return { ok: true, connected: true, online: acc.online !== false, user: acc.user,
+               cor: acc.cor && typeof acc.cor === "object" ? acc.cor : null };
+    }
+    // 兼容只回传 user 对象（而不是完整 status）的后端。
+    return { ok: true, connected: true, online: acc.online !== false, user: acc,
+             cor: acc.cor && typeof acc.cor === "object" ? acc.cor : null };
+  }
+  function applyAccountStatus(st, opts) {
+    opts = opts || {};
+    ACCOUNT.status = st && typeof st === "object" ? st : null;
+    const user = statusUser(ACCOUNT.status);
+    const logged = isLoggedIn(ACCOUNT.status);
+    const open = isAccountOpen();
+    const wasProfile = ACCOUNT.view === "profile";
+    renderAccountDock();
+    if (!open) return;
+    if (logged) {
+      renderAccountProfile(ACCOUNT.status);
+      setAccountView("profile");
+      if (ACCOUNT.status.error) setAccountNotice(accountErrorText(ACCOUNT.status.error), "warn");
+      return;
+    }
+    if (wasProfile || opts.onOpen || opts.forceLogin || isAuthExpired(ACCOUNT.status)) {
+      setAccountView("login");
+    }
+    if (isAuthExpired(ACCOUNT.status)) {
+      setAccountNotice(accountErrorText(ACCOUNT.status.error) || "登录状态已过期，请重新登录。", "err");
+    } else if (ACCOUNT.status && ACCOUNT.status.error) {
+      setAccountNotice(accountErrorText(ACCOUNT.status.error), "err");
+    } else if (ACCOUNT.status && ACCOUNT.status.connected && !user) {
+      setAccountNotice("账号资料不完整，请刷新状态或重新登录。", "err");
+    } else if (wasProfile) {
+      setAccountNotice("当前未登录 GX 账号，请先登录。", "info");
+    }
+  }
+  async function fetchAccountStatus() {
+    const b = api();
+    if (!b || typeof b.account_status !== "function") return null;
+    try {
+      const st = await b.account_status();
+      return st && typeof st === "object" ? st : { ok: false, connected: false, error: "账号服务返回了无效数据。" };
+    } catch (e) {
+      return { ok: false, connected: false, error: errToText(e) || "账号状态获取失败。" };
+    }
+  }
+  // The page can run before pywebview injects its API and again on
+  // `pywebviewready`; only the first ready attempt may issue the startup
+  // profile refresh. No timer / heartbeat is involved.
+  function bootAccountStatus() {
+    if (accountInitStarted || !hasAccountBridge()) return;
+    accountInitStarted = true;
+    refreshAccountStatus({ init: true });
+  }
+  async function refreshAccountStatus(opts) {
+    opts = opts || {};
+    if (!hasAccountBridge()) {
+      if (opts.onOpen) setAccountNotice("请在 ScoreH 桌面窗口使用", "err");
+      return null;
+    }
+    const mySeq = ++accountSeq;
+    if (opts.button) setRefreshBusy(true);
+    let st;
+    try {
+      st = await fetchAccountStatus();
+    } finally {
+      if (opts.button) setRefreshBusy(false);
+    }
+    if (mySeq !== accountSeq) return st;
+    if (!st || typeof st !== "object") st = { ok: false, connected: false, error: "账号服务返回了无效数据。" };
+    applyAccountStatus(st, opts);
+    if (opts.button) {
+      if (isLoggedIn(st)) {
+        if (!st.error) {
+          setAccountNotice(st.online === false ? "当前处于离线状态；已显示本地账号资料。" : "账号状态已刷新。",
+            st.online === false ? "warn" : "ok");
+        }
+      } else if (!st.error && !isAuthExpired(st)) {
+        setAccountNotice("尚未登录 GX 账号。", "info");
+      }
+    }
+    return st;
+  }
+  async function openAccountModal() {
+    if (!hasAccountBridge()) {
+      showToast(api() ? "请在 ScoreH 桌面窗口使用（当前版本未启用 GX 账号桥接）" : "请在 ScoreH 桌面窗口使用");
+      return;
+    }
+    if (isAccountOpen()) return;
+    ACCOUNT.lastFocus = document.activeElement;
+    setLoginError(""); setRegError(""); setAccountNotice("", "");
+    const logged = isLoggedIn(ACCOUNT.status);
+    setAccountView(logged ? "profile" : "login");
+    if (logged) renderAccountProfile(ACCOUNT.status);
+    $("accountModal").classList.add("open");
+    const closeBtn = $("accountClose");
+    if (closeBtn) closeBtn.focus();
+    await refreshAccountStatus({ onOpen: true });
+    if (!isAccountOpen()) return;
+    const active = document.activeElement;
+    if (active === closeBtn || !$("accountModal").contains(active)) {
+      const target = ACCOUNT.view === "profile" ? $("profileRefresh")
+        : (ACCOUNT.view === "register" ? $("regUsername") : $("loginAccount"));
+      if (target) target.focus();
+    }
+  }
+  function closeAccountModal() {
+    const modal = $("accountModal");
+    if (!modal || !modal.classList.contains("open")) return;
+    modal.classList.remove("open");
+    clearSecretInputs();
+    setLoginError(""); setRegError(""); setAccountNotice("", "");
+    const back = ACCOUNT.lastFocus;
+    ACCOUNT.lastFocus = null;
+    if (back && typeof back.focus === "function" && document.contains(back)) back.focus();
+  }
+  async function submitLogin() {
+    if (ACCOUNT.busy) return;
+    setAccountNotice("", "");
+    setLoginError("");
+    const login = $("loginAccount").value.trim();
+    const password = $("loginPassword").value;
+    const code = $("loginCode").value.trim();
+    if (!login) { failLogin("请输入账号/邮箱。", "loginAccount"); return; }
+    if (!password) { failLogin("请输入密码。", "loginPassword"); return; }
+    const b = api();
+    if (!b || typeof b.account_login !== "function") { failLogin("请在 ScoreH 桌面窗口使用。", null); return; }
+    setAuthBusy(true, "login");
+    const attempt = ++loginAttemptSeq;
+    const timeoutMs = Math.max(100, Number(window.__loginTimeoutMs) || 25000);
+    let r;
+    let timedOut = false;
+    try {
+      r = await Promise.race([
+        Promise.resolve(b.account_login({ login: login, password: password, code: code })),
+        new Promise((_, reject) => setTimeout(() => {
+          timedOut = true;
+          reject({ __loginTimeout: true });
+        }, timeoutMs)),
+      ]);
+    } catch (e) {
+      if (timedOut || (e && e.__loginTimeout)) {
+        r = { ok: false, connected: false, kind: "timeout", retryable: true,
+              error: "登录请求超时（" + Math.round(timeoutMs / 1000) + " 秒）：请检查网络连接后重试；已保留你输入的内容。" };
+      } else {
+        r = { ok: false, connected: false, kind: "unknown", retryable: true,
+              error: errToText(e) || "登录失败，请稍后重试。" };
+      }
+    } finally {
+      setAuthBusy(false, "login");
+    }
+    accountSeq++;  // 让更早发出的账号状态刷新结果失效
+    if (attempt !== loginAttemptSeq) return;
+    if (!r || typeof r !== "object") r = { ok: false, error: "账号服务返回了无效数据。" };
+    if (r.ok === false || r.need_2fa || (r.error && !r.connected)) {
+      let msg = accountErrorText(r.error);
+      if (!msg) msg = r.need_2fa ? "需要两步验证码。" : "登录失败，请稍后重试。";
+      if (r.need_2fa) {
+        if (!/两步|验证码|2fa/i.test(msg)) msg += " 请输入两步验证码后重试。";
+        setLoginError(msg);
+        $("loginCode").focus();
+        return;
+      }
+      setLoginError(loginFailureText(r, msg));
+      // 失败不清空用户名/密码：用户可直接修改任一字段后再次登录；只把焦点放到最可能需要改的地方。
+      const kind = String(r.kind || "");
+      if (kind === "bad_username") { $("loginAccount").focus(); $("loginAccount").select(); }
+      else if (kind === "bad_password" || kind === "bad_credentials" || kind === "invalid_input") {
+        $("loginPassword").focus(); $("loginPassword").select();
+      }
+      return;
+    }
+    clearSecretInputs();
+    let st = r;
+    if (!isLoggedIn(st)) {
+      const fresh = await fetchAccountStatus();
+      if (fresh) st = fresh;
+    }
+    if (isLoggedIn(st)) {
+      applyAccountStatus(st, { forceLogin: true });
+      if (st.error) setAccountNotice(accountErrorText(st.error), "warn");
+      else if (st.online === false) setAccountNotice("已登录，但当前处于离线状态。", "warn");
+      else setAccountNotice("已登录 GX 账号。", "ok");
+      return;
+    }
+    setAccountView("login");
+    if (isAuthExpired(st)) setLoginError(accountErrorText(st.error) || "登录状态已过期，请重新登录。");
+    else setLoginError((st && st.error ? accountErrorText(st.error) : "") || "登录未完成，请刷新状态或重试。");
+  }
+  async function submitLink() {
+    if (ACCOUNT.busy) return;
+    setAccountNotice("", "");
+    setLinkError("");
+    const code = $("linkCode").value.trim();
+    if (!code) { setLinkError("请输入凌美核心生成的关联码。"); $("linkCode").focus(); return; }
+    const b = api();
+    if (!b || typeof b.account_link !== "function") {
+      setLinkError("请在 ScoreH 桌面窗口使用。"); return;
+    }
+    setAuthBusy(true, "link");
+    let r;
+    try { r = await b.account_link({ code: code }); }
+    catch (e) { r = { ok: false, error: errToText(e) || "关联失败，请稍后重试。" }; }
+    setAuthBusy(false, "link");
+    accountSeq++;
+    if (!r || typeof r !== "object") r = { ok: false, error: "账号服务返回了无效数据。" };
+    if (r.ok === false || (r.error && !r.connected)) {
+      setLinkError(accountErrorText(r.error) || "关联失败，请稍后重试。");
+      return;
+    }
+    $("linkCode").value = "";
+    let st = r;
+    if (!isLoggedIn(st)) {
+      const fresh = await fetchAccountStatus();
+      if (fresh) st = fresh;
+    }
+    if (isLoggedIn(st)) {
+      applyAccountStatus(st, { forceLogin: true });
+      if (st.error) setAccountNotice(accountErrorText(st.error), "warn");
+      else if (st.online === false) setAccountNotice("已关联并登录，但当前处于离线状态。", "warn");
+      else setAccountNotice("已通过凌美核心关联并登录 GX 账号。", "ok");
+      return;
+    }
+    setAccountView("login");
+    setLinkError((st && st.error ? accountErrorText(st.error) : "") || "关联未完成，请刷新状态或重试。");
+  }
+  async function submitRegister() {
+    if (ACCOUNT.busy) return;
+    setAccountNotice("", "");
+    setRegError("");
+    const username = $("regUsername").value.trim();
+    const email = $("regEmail").value.trim();
+    const password = $("regPassword").value;
+    const passwordConfirm = $("regPasswordConfirm").value;
+    const invite = $("regInvite").value.trim();
+    const agreeTerms = $("regAgreeTerms").checked;
+    const agreePrivacy = $("regAgreePrivacy").checked;
+    const agreeContent = $("regAgreeContent").checked;
+    const ulen = Array.from(username).length;
+    if (ulen < 2 || ulen > 20) { failReg("用户名需为 2–20 个字符。", "regUsername"); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { failReg("请输入有效的邮箱地址。", "regEmail"); return; }
+    if (Array.from(password).length < 8 || !/[A-Za-z]/.test(password) || !/\d/.test(password)) {
+      failReg("密码至少 8 位，且同时包含字母和数字。", "regPassword");
+      return;
+    }
+    if (password !== passwordConfirm) { failReg("两次输入的密码不一致。", "regPasswordConfirm"); return; }
+    if (!agreeTerms || !agreePrivacy || !agreeContent) {
+      failReg("请先阅读并同意全部三项协议（用户条款、隐私政策、内容规范）。",
+        !agreeTerms ? "regAgreeTerms" : (!agreePrivacy ? "regAgreePrivacy" : "regAgreeContent"));
+      return;
+    }
+    if (Array.from(invite).length > 128) { failReg("邀请码过长，请检查后重试。", "regInvite"); return; }
+    const b = api();
+    if (!b || typeof b.account_register !== "function") { failReg("请在 ScoreH 桌面窗口使用。", null); return; }
+    setAuthBusy(true, "register");
+    let r;
+    try {
+      r = await b.account_register({
+        username: username,
+        email: email,
+        password: password,
+        password_confirm: passwordConfirm,
+        agree_terms: agreeTerms,
+        agree_privacy: agreePrivacy,
+        agree_content: agreeContent,
+        invite: invite
+      });
+    } catch (e) {
+      r = { ok: false, error: errToText(e) || "注册失败，请稍后重试。" };
+    }
+    setAuthBusy(false, "register");
+    accountSeq++;  // 让更早发出的账号状态刷新结果失效
+    if (!r || typeof r !== "object") r = { ok: false, error: "账号服务返回了无效数据。" };
+    if (r.ok !== true) {
+      failReg(accountErrorText(r.error) || "注册失败，请稍后重试。", null);
+      return;
+    }
+    clearSecretInputs();
+    const backendMsg = typeof r.message === "string" ? r.message.trim() : "";
+    const uname = typeof r.username === "string" && r.username.trim() ? r.username.trim() : username;
+    const needsVerify = !!r.needs_verify;
+    let msg = backendMsg || "账号已创建。";
+    if (needsVerify && !/验证/.test(msg)) msg += " 请查收验证邮件（未验证不能发帖）。";
+    if (r.logged_in) {
+      let st = await fetchAccountStatus();
+      if (!isLoggedIn(st) && r.account && typeof r.account === "object") {
+        const fromAccount = accountStatusFromRegister(r.account);
+        if (fromAccount) st = fromAccount;
+      }
+      if (isLoggedIn(st)) {
+        applyAccountStatus(st, { forceLogin: true });
+        if (st.online === false) setAccountNotice(msg + " 当前处于离线状态。", "warn");
+        else setAccountNotice(msg, "ok");
+        return;
+      }
+      setAccountView("login");
+      if (uname) $("loginAccount").value = uname;
+      setAccountNotice(msg + "（自动登录状态未能确认，请重新登录）", "warn");
+      $("loginPassword").focus();
+      return;
+    }
+    setAccountView("login");
+    if (uname) $("loginAccount").value = uname;
+    setAccountNotice(msg, needsVerify ? "warn" : "ok");
+    $("loginPassword").focus();
+  }
+  async function doAccountLogout() {
+    if (ACCOUNT.busy) return;
+    const b = api();
+    if (!b || typeof b.account_logout !== "function") {
+      setAccountNotice("请在 ScoreH 桌面窗口使用。", "err");
+      return;
+    }
+    ACCOUNT.busy = true;
+    const btn = $("profileLogout"), refreshBtn = $("profileRefresh");
+    btn.disabled = true; refreshBtn.disabled = true; btn.textContent = "退出中…";
+    let r;
+    try {
+      r = await b.account_logout();
+    } catch (e) {
+      r = { ok: false, error: errToText(e) || "退出登录失败，请稍后重试。" };
+    }
+    ACCOUNT.busy = false;
+    btn.disabled = false; refreshBtn.disabled = false; btn.textContent = "退出登录";
+    accountSeq++;
+    if (!r || typeof r !== "object") r = { ok: false, error: "账号服务返回了无效数据。" };
+    if (r.ok === false) {
+      setAccountNotice("退出登录失败：" + (accountErrorText(r.error) || errToText(r.warning) || "未知错误"), "err");
+      return;
+    }
+    clearSecretInputs();
+    ACCOUNT.status = { ok: true, connected: false, online: false, user: null, cor: null };
+    renderAccountDock();
+    setAccountView("login");
+    setLoginError(""); setRegError("");
+    const warning = errToText(r.warning);
+    setAccountNotice(warning ? ("已退出登录。" + warning) : "已退出 GX 账号。", warning ? "warn" : "ok");
+    $("loginAccount").focus();
+  }
+  function onAuthTabKey(e) {
+    if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+    e.preventDefault();
+    const to = e.currentTarget.id === "accountTabLogin" ? "register" : "login";
+    switchAuthTab(to);
+    $(to === "register" ? "accountTabRegister" : "accountTabLogin").focus();
+  }
+  $("accountBtn").addEventListener("click", () => {
+    openAccountModal().catch((e) => showToast("账号面板打开失败：" + (errToText(e) || "未知错误")));
+  });
+  $("accountClose").addEventListener("click", closeAccountModal);
+  $("accountModal").addEventListener("click", (e) => { if (e.target === $("accountModal")) closeAccountModal(); });
+  $("accountTabLogin").addEventListener("click", () => switchAuthTab("login"));
+  $("accountTabRegister").addEventListener("click", () => switchAuthTab("register"));
+  $("accountTabLogin").addEventListener("keydown", onAuthTabKey);
+  $("accountTabRegister").addEventListener("keydown", onAuthTabKey);
+  $("loginToRegister").addEventListener("click", () => switchAuthTab("register"));
+  $("regToLogin").addEventListener("click", () => switchAuthTab("login"));
+  $("loginPane").addEventListener("submit", (e) => {
+    e.preventDefault();
+    submitLogin().catch((err) => setLoginError("登录失败：" + (errToText(err) || "未知错误")));
+  });
+  $("linkSubmit").addEventListener("click", () => {
+    submitLink().catch((err) => setLinkError("关联失败：" + (errToText(err) || "未知错误")));
+  });
+  $("registerPane").addEventListener("submit", (e) => {
+    e.preventDefault();
+    submitRegister().catch((err) => setRegError("注册失败：" + (errToText(err) || "未知错误")));
+  });
+  $("profileRefresh").addEventListener("click", () => {
+    refreshAccountStatus({ button: true }).catch((e) => setAccountNotice("刷新失败：" + (errToText(e) || "未知错误"), "err"));
+  });
+  $("profileLogout").addEventListener("click", () => {
+    doAccountLogout().catch((e) => setAccountNotice("退出登录失败：" + (errToText(e) || "未知错误"), "err"));
+  });
+
+  /* 版本信息页（设置 → 版本信息） */
+  function openAbout() {
+    const st = lastSt || {};
+    $("a_logo").src = document.querySelector(".logo").src;
+    $("a_ver").textContent = "v" + (st.version || "—");
+    $("a_model").textContent = (st.model || "Qwen4-35B-A3B") + " · 本地推理";
+    $("a_backend").textContent = st.backend || "—";
+    $("about").classList.add("open");
+  }
+  function closeAbout() { $("about").classList.remove("open"); }
+  $("about").addEventListener("click", (e) => { if (e.target === $("about")) closeAbout(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") { closeAbout(); closeAccountModal(); }
+  });
+    ["backend", "port", "ctx", "mmvq", "mmvq_shared", "kv_fmt", "dsh_compat",
+   "prefill_chunk", "kv_offload", "kv_resident"].forEach((id) => {
+    const el = $(id);
+    if (el) { el.addEventListener("change", syncDirty); el.addEventListener("input", syncDirty); }
+  });
+  loadCfg();
+  refreshProfileButtons();
+  renderAccountDock();
+  bootAccountStatus();
+  window.addEventListener("pywebviewready", () => {
+    startPoll(); refreshProfileButtons();
+    bootAccountStatus();
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+ScoreH 免费非商业许可协议
+ScoreH Free Non-Commercial License
+Version 2.1 — 2026-12-28
+
+许可人 / Licensor: 大连圣核科技有限公司 (DALIAN SHENGHE TECHNOLOGY CO., LTD.)
+Copyright (c) 2026 大连圣核科技有限公司. All rights reserved.
+
+下载、安装、复制、运行或使用本软件，即表示您已阅读、理解并同意受本协议约束。
+如不同意，请勿使用本软件并删除所有副本。
+GX_LINK 是许可人的品牌名称。本协议是源码可见（source-available）许可，不是 OSI 认可的开源许可证。
+
+======================================================================
+中文版（以中文版为准）
+======================================================================
+
+1. 定义
+-------
+1.1 "本软件"指许可人发布的 ScoreH 源代码、二进制、安装包、文档、界面、图标、构建脚本及其更新，但不包括第三方组件、模型权重和用户内容。
+1.2 "官方渠道"指 https://www.gx.link/ScoreH/ 、https://github.com/galaxix2010/ScoreH 及其 Releases，以及许可人书面指定的其他渠道。
+1.3 "非商业用途"指个人学习、研究、评估、教学、爱好或非营利公益目的的使用，且不以直接或间接获取经济利益、商业优势或商业推广为目的。任何公司、企业、机构为自身经营、生产、管理或对外提供服务而使用本软件（包括内部业务使用），均属于商业用途。
+1.4 "商业用途"包括但不限于：出售、出租、许可、订阅、收费下载、收费安装、收费部署、收费运维、收费技术支持或培训；将本软件作为收费产品或服务的一部分；将本软件集成进商业产品、平台、SaaS、API 或其他收费产品；为公司、企业或机构的内部经营、生产、管理或创收活动使用；用于广告、流量变现或商业引流；其他以获取经济利益或商业优势为目的的使用。
+1.5 "原样副本"指未修改的完整 ScoreH 发行物。本协议不授予修改权；"修改"包括对源代码或发行物进行任何改动、改编、翻译、反向工程、反编译、反汇编、拆解或创作衍生作品。
+
+2. 免费非商业许可与最大范围分发
+--------------------------------
+2.1 在遵守本协议的前提下，许可人授予您全球范围、免费、非独占、不可转让的许可，允许您：
+    (a) 为非商业用途下载、安装、复制、运行和展示本软件；
+    (b) 免费分发、分享、转发、上传、镜像或以其他方式向公众提供本软件的完整原样副本。
+2.2 任何个人或组织均可为促进免费传播而免费托管、镜像或分享本软件的完整原样副本，不构成商业用途；但不得收取任何费用、不得与收费商品或服务捆绑、不得用于广告或商业引流。
+2.3 分发本软件完整原样副本必须：
+    (a) 保留本协议、版权声明、NOTICE、THIRD_PARTY_NOTICES.md 与全部第三方许可文本（包括 LICENSES/ 目录）；
+    (b) 不得修改、删除、替换或裁剪本软件包内的任何文件或功能；
+    (c) 不得使用 ScoreH 官方图标、标识或名称使他人误认为是官方版本；
+    (d) 不得移除或规避任何权利声明。
+    不得以修改版、衍生作品或其他改动版本的形式分发本软件。
+2.4 您不得：
+    (a) 对本软件收取任何费用（包括出售、出租、订阅、付费下载、收费安装、收费部署、收费支持等）；
+    (b) 将本软件用于商业用途；
+    (c) 修改、改编、翻译、反向工程、反编译、反汇编、拆解本软件或创作衍生作品，但适用法律明确强制允许的除外；
+    (d) 删除或更改任何版权、许可或第三方声明；
+    (e) 使用 GX_LINK、ScoreH 的商标、标识或名称暗示官方认可、赞助或背书。
+2.5 未明示授予的一切权利均由许可人保留。本协议不构成销售，仅构成许可；不授予任何商标许可或商业使用权。
+
+3. 商业用途保留
+----------------
+3.1 任何商业用途均需事先取得许可人的书面商业许可。商业许可的范围、费用、期限、地域以及是否包含修改权由双方另行书面约定。
+3.2 未取得书面商业许可前，您不得开始或将本软件用于任何商业用途。商业许可咨询：galaxix@foxmail.com。
+3.3 有限评估例外：公司、企业或机构可在取得商业许可前，仅为决定是否购买商业许可而在内部进行不超过三十（30）日的非生产性评估使用；评估期间不得将本软件用于生产、经营、对外服务或创收，评估期届满后应停止使用或取得商业许可。
+
+4. 第三方组件与模型
+--------------------
+4.1 本软件使用的第三方运行时、库、模型权重等不归许可人所有，适用各自许可证；详见 NOTICE、THIRD_PARTY_NOTICES.md 与 LICENSES/ 目录。本协议不改变这些许可，也不授予您超出其许可范围的权利。
+4.2 Qwen4-35B-A3B 模型权重不包含在安装包内，由 Qwen team, Alibaba Cloud 以 Apache License 2.0 发布；GGUF 量化文件由 Unsloth 提供。ScoreH 与 Qwen、Alibaba Cloud、Unsloth 无关联、未获背书；相关名称仅用于说明兼容模型。
+4.3 您应自行遵守第三方许可证并保留其版权与许可声明。
+
+5. 无担保与 AI 输出
+--------------------
+5.1 本软件按"原样"（AS IS）和"现有"（AS AVAILABLE）提供，不附带任何明示或默示的担保，包括但不限于适销性、特定用途适用性、所有权、不侵权、准确性、完整性、可靠性、安全性、无病毒、不中断或无错误。
+5.2 本软件是生成式 AI 推理工具，模型输出可能不准确、不完整、过时、带偏见或不可用，不构成医疗、法律、金融、税务或其他专业建议。您必须自行核验输出并对使用输出的后果负责；不要将输出直接作为高风险决策的唯一依据。
+5.3 许可人不保证本软件与任何模型、硬件、驱动、操作系统或第三方软件的兼容性，也不承诺提供更新、维护、技术支持或任何服务水平。许可人可随时更改、暂停或停止提供本软件或其任何部分。
+5.4 您应自行备份数据和配置；您理解并承担使用本软件（包括本地推理、第三方组件和网络请求）的全部风险。
+
+6. 责任限制与赔偿
+------------------
+6.1 在适用法律允许的最大范围内，许可人及其董事、员工、关联方和贡献者不对任何直接、间接、附带、特殊、惩罚性或后果性损害承担责任，包括但不限于利润、收入、数据、商誉、业务中断、设备损坏或第三方索赔的损失，无论基于合同、侵权（包括过失）、严格责任或其他法律理论，也无论是否已被告知该等损害的可能性。
+6.2 在适用法律允许的最大范围内，许可人对本协议或本软件的全部责任总额不超过您为取得本软件而实际向许可人支付的金额（免费提供时为人民币 0 元）。
+6.3 如果您违反本协议或适用法律，或违法、侵权使用本软件，导致许可人遭受第三方索赔、行政处罚或损失，您应在法律允许的范围内承担全部责任，并赔偿许可人因此产生的直接损失及合理律师费。
+6.4 本协议不排除或限制依据适用法律不能排除或限制的责任（例如因故意或重大过失造成人身伤害或财产损失的责任，以及消费者依法享有的不可放弃的权利）。在此情形下，许可人的责任在法律允许的最小范围内承担。
+
+7. 合规使用
+------------
+7.1 您应遵守适用的法律法规，包括但不限于出口管制与制裁、数据保护与个人信息保护、生成式人工智能服务及 AI 生成内容标识、知识产权和消费者保护相关规定。
+7.2 您不得利用本软件生成、传播或协助生成违法、侵权、有害或误导性内容，不得侵犯他人知识产权、隐私权或其他权利，不得将本软件用于欺诈、恶意软件、骚扰、仇恨或其他违法活动。
+7.3 您对输入、提示词、模型输出及其使用方式自行负责；如您向公众提供生成式人工智能服务或发布 AI 生成内容，应自行履行适用的安全评估、备案、标识、内容审核等义务。
+7.4 本软件不适用于需要高可靠性的高风险场景（如医疗诊断、法律与金融决策、自动驾驶、工业控制、核设施、武器系统等）；如您选择在上述场景使用，风险由您自行承担并应取得专业意见。
+7.5 本软件按现状提供，不提供任何法律、合规或安全认证。您应自行评估并承担使用本软件的合规责任。
+
+8. 期限、终止与版本
+--------------------
+8.1 本协议自您下载、安装、复制、运行或使用本软件之日起生效，直至您违反本协议或依法终止。
+8.2 如您违反本协议（包括任何未经授权的商业用途），许可人可立即终止本协议及您获得的许可。终止后，您应停止使用并删除本软件的所有副本；但已按本协议合法分发给第三方的副本，不因您的违约而终止其许可，只要第三方继续遵守本协议。
+8.3 每个 ScoreH 发行物随附的许可版本适用于该发行物。许可人可为未来的发行物发布更新版本的许可协议；新版本不追溯适用于已经合法取得并继续遵守原许可的副本，除非法律或新版本明确说明。
+8.4 本协议中关于无担保、责任限制、知识产权、合规与争议解决的条款在终止后继续有效。
+
+9. 法律适用与争议解决
+----------------------
+9.1 本协议适用中华人民共和国法律（不含冲突法规则）。
+9.2 因本协议或本软件引起的争议，双方应首先友好协商；协商不成的，提交许可人住所地有管辖权的人民法院管辖，但适用法律对消费者管辖另有强制性规定的，从其规定。
+9.3 本协议以中文版为准；英文版为便利翻译，如有不一致，以中文版为准。
+
+10. 其他
+---------
+10.1 如果任何条款被认定为无效或不可执行，不影响其余条款的效力，并在法律允许的最大范围内按原意图执行。
+10.2 许可人未行使或延迟行使任何权利，不构成对该权利的放弃。
+10.3 本协议构成双方就把本软件许可事宜的完整约定，并取代先前有关的口头或书面陈述。
+10.4 您不得将本协议项下的权利转让给他人，但按本协议第 2 条向他人分发本软件的除外；任何未经授权的转让无效。
+
+11. 联系方式
+-------------
+许可人：大连圣核科技有限公司（DALIAN SHENGHE TECHNOLOGY CO., LTD.）
+官网：https://www.gx.link/
+ScoreH 产品页：https://www.gx.link/ScoreH/
+GitHub：https://github.com/galaxix2010/ScoreH
+商业许可 / 商务合作：galaxix@foxmail.com
+技术咨询：galaxix@163.com
+
+======================================================================
+English Translation (for convenience only; the Chinese version prevails)
+======================================================================
+
+ScoreH Free Non-Commercial License
+Version 2.1 — 2026-12-28
+
+Licensor: DALIAN SHENGHE TECHNOLOGY CO., LTD. (大连圣核科技有限公司)
+Copyright (c) 2026 DALIAN SHENGHE TECHNOLOGY CO., LTD. All rights reserved.
+
+By downloading, installing, copying, running or using the Software, you acknowledge that you have read, understood and agree to be bound by this License. If you do not agree, do not use the Software and delete all copies.
+GX_LINK is a brand name of the Licensor. This is a source-available license, not an OSI-approved open-source license.
+
+1. Definitions
+--------------
+1.1 "Software" means ScoreH source code, binaries, installers, documentation, user interfaces, icons, build scripts and their updates, but excludes third-party components, model weights and user content.
+1.2 "Official Channels" means https://www.gx.link/ScoreH/ , https://github.com/galaxix2010/ScoreH and its Releases, and other channels designated in writing by the Licensor.
+1.3 "Non-Commercial Purpose" means use for personal study, research, evaluation, teaching, hobby or non-profit public-interest purposes, not for direct or indirect economic benefit, commercial advantage or commercial promotion. Use by any company, enterprise or institution for its own operations, production, management or external services (including internal business use) is Commercial Use.
+1.4 "Commercial Use" includes, without limitation: sale, rental, licensing, subscription, paid download, paid installation, paid deployment, paid operation, paid technical support or training; inclusion in a paid product or service; integration into a commercial product, platform, SaaS, API or other paid offering; use for internal business operations, production, management or revenue-generating activities; use for advertising, monetization or commercial traffic generation; and any other use for economic benefit or commercial advantage.
+1.5 "Unmodified Copy" means a complete ScoreH distribution without modification. This License does not grant any right to modify the Software; "modify" includes any alteration, adaptation, translation, reverse engineering, decompilation, disassembly, or creation of derivative works of the source code or distribution.
+
+2. Free Non-Commercial License and Broad Distribution
+------------------------------------------------------
+2.1 Subject to this License, the Licensor grants you a worldwide, royalty-free, non-exclusive, non-transferable license to:
+    (a) download, install, copy, run and display the Software for Non-Commercial Purposes;
+    (b) distribute, share, forward, upload, mirror or otherwise make available complete Unmodified Copies free of charge.
+2.2 Any individual or organization may host, mirror or share complete Unmodified Copies free of charge to promote free distribution; this is not Commercial Use, provided that no fee is charged, no bundling with paid goods or services occurs, and it is not used for advertising or commercial traffic generation.
+2.3 Distribution of complete Unmodified Copies must:
+    (a) retain this License, copyright notices, NOTICE, THIRD_PARTY_NOTICES.md and all third-party license texts (including the LICENSES/ directory);
+    (b) not modify, delete, replace or trim any files or functionality within the Software package;
+    (c) not use official ScoreH icons, marks or name in a way that suggests it is an official version;
+    (d) not remove or circumvent any rights notices.
+    Modified Versions, derivative works and other altered versions may not be distributed under this License.
+2.4 You may not:
+    (a) charge any fee for the Software (including sale, rental, subscription, paid download, paid installation, paid deployment or paid support);
+    (b) use the Software for Commercial Use;
+    (c) modify, adapt, translate, reverse engineer, decompile, disassemble or create derivative works of the Software, except to the extent expressly permitted by mandatory applicable law;
+    (d) remove or alter any copyright, license or third-party notices;
+    (e) use GX_LINK or ScoreH trademarks, marks or names to imply endorsement, sponsorship or official approval.
+2.5 All rights not expressly granted are reserved. This License is a license, not a sale; no trademark license or commercial use rights are granted.
+
+3. Commercial Use Reserved
+---------------------------
+3.1 Any Commercial Use requires a prior written commercial license from the Licensor. The scope, fees, term, territory and whether modification rights are included shall be agreed by the parties in writing.
+3.2 You may not commence or engage in any Commercial Use before obtaining such written commercial license. Commercial licensing contact: galaxix@foxmail.com.
+3.3 Limited evaluation exception: a company, enterprise or institution may use the Software internally for no more than thirty (30) days solely to decide whether to obtain a commercial license, provided that such use is not for production, operations, external services or revenue, and that it stops using the Software or obtains a commercial license at the end of the evaluation period.
+
+4. Third-Party Components and Models
+-------------------------------------
+4.1 Third-party runtimes, libraries and model weights used with the Software are not owned by the Licensor and are subject to their respective licenses; see NOTICE, THIRD_PARTY_NOTICES.md and the LICENSES/ directory. This License does not alter those licenses or grant you rights beyond their scope.
+4.2 The Qwen4-35B-A3B model weights are not included in the installer and are released by the Qwen team, Alibaba Cloud under the Apache License 2.0; the GGUF quantized files are provided by Unsloth. ScoreH is not affiliated with or endorsed by Qwen, Alibaba Cloud or Unsloth; those names are used only to identify compatible models.
+4.3 You must comply with third-party licenses and retain their copyright and license notices.
+
+5. No Warranty and AI Outputs
+------------------------------
+5.1 The Software is provided "AS IS" and "AS AVAILABLE", without any express or implied warranties, including but not limited to merchantability, fitness for a particular purpose, title, non-infringement, accuracy, completeness, reliability, security, freedom from viruses, uninterrupted operation or error-free operation.
+5.2 The Software is a generative AI inference tool. Model outputs may be inaccurate, incomplete, outdated, biased or unavailable and do not constitute medical, legal, financial, tax or other professional advice. You must independently verify outputs and are responsible for the consequences of using them; do not rely on outputs as the sole basis for high-risk decisions.
+5.3 The Licensor does not warrant compatibility with any model, hardware, driver, operating system or third-party software, and does not promise updates, maintenance, technical support or any service level. The Licensor may change, suspend or discontinue the Software or any part of it at any time.
+5.4 You are responsible for backing up your data and configuration, and you assume all risks of using the Software (including local inference, third-party components and network requests).
+
+6. Limitation of Liability and Indemnity
+-----------------------------------------
+6.1 To the maximum extent permitted by applicable law, the Licensor and its directors, employees, affiliates and contributors shall not be liable for any direct, indirect, incidental, special, punitive or consequential damages, including but not limited to loss of profits, revenue, data, goodwill, business interruption, equipment damage or third-party claims, whether based on contract, tort (including negligence), strict liability or any other legal theory, and whether or not advised of the possibility of such damages.
+6.2 To the maximum extent permitted by applicable law, the Licensor's aggregate liability under this License or in connection with the Software shall not exceed the amount you actually paid to the Licensor to obtain the Software (which is RMB 0 where the Software is provided free of charge).
+6.3 If you breach this License or applicable law, or use the Software unlawfully or infringingly, and such conduct causes third-party claims, administrative penalties or losses to the Licensor, you shall, to the extent permitted by law, bear full responsibility and indemnify the Licensor for its direct losses and reasonable attorneys' fees.
+6.4 This License does not exclude or limit any liability that cannot be excluded or limited under applicable law (for example, liability for personal injury or property damage caused by intent or gross negligence, and mandatory consumer rights). In such cases, the Licensor's liability shall be limited to the minimum extent permitted by law.
+
+7. Compliant Use
+-----------------
+7.1 You shall comply with applicable laws and regulations, including those relating to export controls and sanctions, data protection and personal information protection, generative AI services and AI-generated content labeling, intellectual property and consumer protection.
+7.2 You may not use the Software to generate, disseminate or assist in generating unlawful, infringing, harmful or misleading content, to infringe the intellectual property, privacy or other rights of others, or for fraud, malware, harassment, hate or other unlawful activities.
+7.3 You are responsible for inputs, prompts, model outputs and how you use them. If you provide generative AI services to the public or publish AI-generated content, you are responsible for complying with applicable security assessment, filing, labeling and content moderation obligations.
+7.4 The Software is not intended for high-reliability, high-risk scenarios (such as medical diagnosis, legal or financial decisions, autonomous driving, industrial control, nuclear facilities or weapons systems). If you choose to use it in such scenarios, you do so at your own risk and should obtain professional advice.
+7.5 The Software is provided as-is and does not carry any legal, compliance or security certification. You are responsible for assessing and bearing compliance responsibilities for your use.
+
+8. Term, Termination and Versions
+----------------------------------
+8.1 This License takes effect when you download, install, copy, run or use the Software and continues until you breach this License or it is terminated in accordance with law.
+8.2 If you breach this License (including any unauthorized Commercial Use), the Licensor may immediately terminate this License and the rights granted to you. Upon termination, you must stop using the Software and delete all copies; however, the licenses of copies lawfully distributed to third parties under this License shall not terminate solely because of your breach, provided those third parties continue to comply with this License.
+8.3 The version of this License included with a ScoreH release applies to that release. The Licensor may publish updated versions of this License for future releases; a new version does not retroactively apply to copies lawfully obtained and continuing to comply with the prior license, unless required by law or expressly stated in the new version.
+8.4 The provisions concerning no warranty, limitation of liability, intellectual property, compliance and dispute resolution survive termination.
+
+9. Governing Law and Dispute Resolution
+---------------------------------------
+9.1 This License is governed by the laws of the People's Republic of China (excluding conflict-of-law rules).
+9.2 Any dispute arising from this License or the Software shall first be resolved through friendly negotiation; if negotiation fails, it shall be submitted to the competent people's court at the Licensor's domicile, unless mandatory provisions of applicable law on consumer jurisdiction provide otherwise.
+9.3 The Chinese version of this License prevails; the English version is provided for convenience only, and in case of inconsistency, the Chinese version controls.
+
+10. Miscellaneous
+------------------
+10.1 If any provision is held invalid or unenforceable, the remaining provisions shall remain in effect and the invalid provision shall be enforced to the maximum extent permitted by law in accordance with its original intent.
+10.2 No failure or delay by the Licensor in exercising any right constitutes a waiver of that right.
+10.3 This License constitutes the entire agreement between the parties regarding the licensing of the Software and supersedes prior oral or written statements on that subject.
+10.4 You may not assign your rights under this License, except for distributing the Software to others in accordance with Section 2; any unauthorized assignment is void.
+
+11. Contact
+------------
+Licensor: DALIAN SHENGHE TECHNOLOGY CO., LTD. (大连圣核科技有限公司)
+Website: https://www.gx.link/
+ScoreH product page: https://www.gx.link/ScoreH/
+GitHub: https://github.com/galaxix2010/ScoreH
+Commercial licensing / business: galaxix@foxmail.com
+Technical inquiries: galaxix@163.com

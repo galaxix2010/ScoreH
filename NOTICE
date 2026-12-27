@@ -1,0 +1,28 @@
+ScoreH
+Copyright (c) 2026 大连圣核科技有限公司 (DALIAN SHENGHE TECHNOLOGY CO., LTD.)
+GX_LINK is a brand name of the copyright holder.
+
+This product includes / uses model weights of Qwen4-35B-A3B:
+
+  Qwen4-35B-A3B
+  Copyright belongs to the Qwen team, Alibaba Cloud.
+  Licensed under the Apache License, Version 2.0.
+  Model repository: https://huggingface.co/Qwen/Qwen4-35B-A3B
+
+  GGUF quantized files (UD-IQ4_XS / UD-Q4_K_XL) quantized by Unsloth,
+  https://huggingface.co/unsloth — derived from the Qwen4-35B-A3B weights and
+  distributed under the same Apache License, Version 2.0. The GGUF files are
+  used unmodified by ScoreH (read-only loading for inference).
+
+ScoreH is an independent inference engine. It is not affiliated with, endorsed by, or
+sponsored by Qwen, Alibaba Cloud, or Unsloth. The names "Qwen", "Qwen4" and
+"Qwen4-35B-A3B" are names/trademarks of their respective owners and are used only to
+identify the model. The Apache License, Version 2.0 does not grant trademark rights
+(Section 6).
+
+Third-party software bundled with the desktop distribution (Python runtime, numpy,
+regex, cffi, pycparser, clr_loader, pythonnet, proxy_tools, pywebview, Tcl/Tk, etc.)
+keeps its own copyright and licence; see THIRD_PARTY_NOTICES.md and LICENSES/.
+
+Full Apache License 2.0 text: LICENSES/Apache-2.0.txt
+Website: https://www.gx.link

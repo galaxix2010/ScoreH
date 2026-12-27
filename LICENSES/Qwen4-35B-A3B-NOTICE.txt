@@ -1,0 +1,30 @@
+Qwen4-35B-A3B — attribution notice
+==================================
+
+Model: Qwen4-35B-A3B (architecture: qwen4exp)
+Copyright belongs to the Qwen team, Alibaba Cloud.
+Licensed under the Apache License, Version 2.0 (full text: ./Apache-2.0.txt).
+
+Source model repository: https://huggingface.co/Qwen/Qwen4-35B-A3B
+GGUF quantized files: UD-IQ4_XS (shard 1) and UD-Q4_K_XL (shard 2, PLE / n-gram table),
+quantized by Unsloth — https://huggingface.co/unsloth; derived from the Qwen4-35B-A3B
+weights and distributed under the same Apache License, Version 2.0.
+
+The GGUF files shipped in ScoreH's desktop distribution
+(models\qwen4-35b-a3b\Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf and
+models\qwen4-35b-a3b\Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf) are used unmodified.
+No changes were made to the model weights or to the GGUF files.
+
+ScoreH is an independent inference engine and is not affiliated with, endorsed by, or
+sponsored by Qwen, Alibaba Cloud or Unsloth. "Qwen", "Qwen4" and "Qwen4-35B-A3B" are
+names/trademarks of their respective owners, used only to identify the model. Apache
+License 2.0, Section 6, does not grant trademark rights.
+
+THE MODEL AND ANY OUTPUT AND RESULTS THEREFROM ARE PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+QWEN, ITS AFFILIATES OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE MODEL OR THE USE OR OTHER DEALINGS IN THE MODEL.
+
+Website: https://www.gx.link
